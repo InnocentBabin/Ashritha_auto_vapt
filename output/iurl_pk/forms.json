@@ -1,0 +1,73 @@
+{
+  "forms": [
+    {
+      "form": {
+        "action": "https://iurl.pk/user/login/auth",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "email",
+            "type": "text",
+            "required": false,
+            "value": ""
+          },
+          {
+            "name": "password",
+            "type": "password",
+            "required": false,
+            "value": "",
+            "sensitive": true
+          },
+          {
+            "name": "rememberme",
+            "type": "checkbox",
+            "required": false,
+            "value": ""
+          },
+          {
+            "name": "_token",
+            "type": "hidden",
+            "required": false,
+            "value": "$2y$10$J9FrT.yPDTGDJQ9oGIo0xu5p3P8gMkdY9FIgxrfJOW.k2ItAY6h0q"
+          }
+        ]
+      },
+      "timestamp": "2026-07-18T23:53:12.288624"
+    },
+    {
+      "form": {
+        "action": "https://iurl.pk/user/login/auth",
+        "method": "POST",
+        "fields": [
+          {
+            "name": "email",
+            "type": "text",
+            "required": false,
+            "value": ""
+          },
+          {
+            "name": "password",
+            "type": "password",
+            "required": false,
+            "value": "",
+            "sensitive": true
+          },
+          {
+            "name": "rememberme",
+            "type": "checkbox",
+            "required": false,
+            "value": ""
+          },
+          {
+            "name": "_token",
+            "type": "hidden",
+            "required": false,
+            "value": "$2y$10$Yn5qrYy/sE1iO9V95vB8WeDGhffa.R1yBG3ZEQm0RhEjf6mY1YVT."
+          }
+        ]
+      },
+      "timestamp": "2026-07-18T23:58:47.511477"
+    }
+  ],
+  "timestamp": "2026-07-18T23:58:47.542282"
+}

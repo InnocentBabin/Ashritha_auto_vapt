@@ -1,0 +1,1555 @@
+{
+  "categorized_endpoints": {
+    "authentication": [
+      {
+        "url": "https://jldemc.in/cms/users/login.html#myModal",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:24:16.946533",
+        "data": {
+          "discovered_from": "https://jldemc.in/cms/users/index.php"
+        }
+      }
+    ],
+    "api": [],
+    "admin": [
+      {
+        "url": "https://briskinfosec.com/admin",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:05.084800",
+        "data": {
+          "status_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "content_length": 283020
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/solutions/access-control",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/solutions/cloud-config-review",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      }
+    ],
+    "dashboard": [
+      {
+        "url": "https://briskinfosec.com/dashboard",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:05.132268",
+        "data": {
+          "status_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "content_length": 283020
+        }
+      }
+    ],
+    "static": [
+      {
+        "url": "https://jldemc.in/cms/users/assets/css/bootstrap.css",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:24:16.946533",
+        "data": {
+          "discovered_from": "https://jldemc.in/cms/users/index.php"
+        }
+      },
+      {
+        "url": "https://jldemc.in/cms/users/assets/font-awesome/css/font-awesome.css",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:24:16.946533",
+        "data": {
+          "discovered_from": "https://jldemc.in/cms/users/index.php"
+        }
+      },
+      {
+        "url": "https://jldemc.in/cms/users/assets/css/style.css",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:24:16.946533",
+        "data": {
+          "discovered_from": "https://jldemc.in/cms/users/index.php"
+        }
+      },
+      {
+        "url": "https://jldemc.in/cms/users/assets/css/style-responsive.css",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:24:16.946533",
+        "data": {
+          "discovered_from": "https://jldemc.in/cms/users/index.php"
+        }
+      },
+      {
+        "url": "https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.013074",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/theme/css/base.css",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.013074",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/theme/css/style.css?v=1784397664",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.013074",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/theme/css/responsive.css?v=1784397664",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.015082",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/theme/css/style.css?v=1784397665",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:11.290677",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/docs"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/theme/css/responsive.css?v=1784397665",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:11.290677",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/docs"
+        }
+      }
+    ],
+    "user_input": [
+      {
+        "url": "https://www.briskinfosec.com/compliance/security-posture",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/solutions/threat-intel-platform",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      }
+    ],
+    "data_endpoints": [
+      {
+        "url": "https://briskinfosec.com/api/",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:05.204884",
+        "data": {
+          "status_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "content_length": 283020
+        }
+      },
+      {
+        "url": "https://briskinfosec.com/graphql",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:05.252534",
+        "data": {
+          "status_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "content_length": 283020
+        }
+      },
+      {
+        "url": "https://briskinfosec.com/rest/",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:05.332413",
+        "data": {
+          "status_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "content_length": 283020
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/apisecurity",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.017089",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/databasepenetration",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.017089",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/crest-vapt",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.017089",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/datasecurityaudit",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.020005",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/dataprivacyaudit",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.020005",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/datamasking",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.020005",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/databreachsim",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.020005",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/data-privacy-compliance",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/data-retention",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/data-governance",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/data-privacy-training",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/pressroom/briskinfosec-becomes-a-founding-signatory-of-the-crest-ai-charter",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      }
+    ],
+    "file_uploads": [],
+    "other": [
+      {
+        "url": "https://jldemc.in/cms/users/index.php",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:24:16.946533",
+        "data": {
+          "status_code": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "content_length": 5300
+        }
+      },
+      {
+        "url": "https://jldemc.in/cms/users/registration.php",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:24:16.946533",
+        "data": {
+          "discovered_from": "https://jldemc.in/cms/users/index.php"
+        }
+      },
+      {
+        "url": "http://jldemc.in/cms/",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:24:16.946533",
+        "data": {
+          "discovered_from": "https://jldemc.in/cms/users/index.php"
+        }
+      },
+      {
+        "url": "https://briskinfosec.com/v2/",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:05.072018",
+        "data": {
+          "status_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "content_length": 283020
+        }
+      },
+      {
+        "url": "https://briskinfosec.com/v1/",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:05.295962",
+        "data": {
+          "status_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "content_length": 283020
+        }
+      },
+      {
+        "url": "https://briskinfosec.com/docs",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:05.446456",
+        "data": {
+          "status_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "content_length": 283020
+        }
+      },
+      {
+        "url": "https://briskinfosec.com/swagger",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:05.460524",
+        "data": {
+          "status_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "content_length": 283020
+        }
+      },
+      {
+        "url": "https://briskinfosec.com",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:05.540312",
+        "data": {
+          "status_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "content_length": 283020
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.013074",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/assets/logo.webp",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.013074",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "tel:+917305979248",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.015082",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/aboutus",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.015082",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/scope-my-security-program",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.015082",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/clients",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.015082",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/testimonials",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.015082",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/careers",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.015082",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/partnership",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.015082",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/industries/bfsi",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.015082",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/industries/healthcare",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.015082",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/industries/manufacturing",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.015082",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/industries/government",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.015082",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/industries/energy",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.015082",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/industries/telecom",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.015082",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/industries/technology",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.015082",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/industries/retail",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.015082",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/industries",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.015082",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/contact",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.015082",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/responsibledisclosure",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.015082",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/cverify",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.015082",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/tcverify",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.015082",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/applicationsecurity",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.017089",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/mobileappsecurity",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.017089",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/cloudsecurity",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.017089",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/networksecurity",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.017089",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/iotpenetration",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.017089",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/otsecurity",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.017089",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/wirelesssecurity",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.017089",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/redteam",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.017089",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/aisecurity",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.018100",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/digitalforensics",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.020005",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/cyberintelligence",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.020005",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/securecodereview",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.020005",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/devsecops",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.020005",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/hardwaresecurity",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.020005",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/thickclientsecurity",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.020005",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/hostlevelsecurity",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.020005",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/automotivevapt",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.020005",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/telecomvapt",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.020005",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/dspm",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.020005",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/sbom-sca",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services/websitesecurity",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/services",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/iso27001",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/soc2",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/pci-dss",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/hipaa",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/gdpr",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/dpdpa",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/nist-csf",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/irdai",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/iso22301",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/iso42001",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/iec62443",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/iso21434",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/pdpl",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/grc-framework",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/cyber-risk",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/tprm",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/national-security",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/cyber-insurance",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/cybersecurity-maturity",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/ai-maturity",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/cyber-resilience",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/bcpdr",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/vit-compliance",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/bia",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/solutions/mssp",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/solutions/soc",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/solutions/vciso",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/solutions/incident-response",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/solutions/virtual-team",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/solutions/thirdeye",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/solutions/soar",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/solutions/sec-monitoring-governance",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/solutions/cyber-threat-intel",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/solutions/lateral-movement",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/solutions/pentest-as-service",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/solutions/perimeter-security",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/solutions/cdn-security",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/solutions/network-architecture",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/solutions/cloud-sec-mgmt",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/solutions/virtualization-security",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/solutions",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/threat-modeling",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/ransomware-readiness",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/threat-vulnerability",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/military-grade",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/hacker-pov",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/security-awareness",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/phishing-simulation",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.021857",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/tabletop-exercise",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/sec-code-training",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/cybersec-culture",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/cybersec-leadership",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/incident-response-training",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/appsec-governance",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/quarterly-appsec",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/min-sec-baseline",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/secure-sdlc",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/cyber-sense-plan",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/integration-threat",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/infra-risk-assessment",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/web-extensions-security",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/bsafe",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity/layered-security",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/maturity",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/products/lura-portal",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/products/lura-insight",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/products/brisk-box",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/products",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/staffing",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/blogs",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/videos",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/casestudies",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/pressroom",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/threatsploit",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/tooloftheday",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.029941",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/carousel",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.033334",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/flyers",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.033334",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/resources",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.033334",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/cybersecurityscore",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.034601",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/book-a-meeting",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.034601",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/briskinfosec-accreditation",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.040624",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/compliance/iso27001-2022",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.046647",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/threatsploitreport/threatsploitdetail/threatsploit-adversary-report-july-2026",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/threatsploitreport/threatsploitdetail/threatsploit-adversary-report-june-2026",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/threatsploitreport/threatsploitdetail/threatsploit-adversary-report-may-2026",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/blogs/blogsdetail/why-annual-vapt-needs-a-new-approach-in-the-ai-era",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/carousel/readcarousel/bridging-the-gap-between-compliance-security",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/pressroom/Exhibiting-at-UMAGINE-TN-2026",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/blogs/blogsdetail/cybersecurity-checklists-for-msmes-insurers-nbfcs-and-mutual-funds",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/blogs/blogsdetail/securing-indias-most-critical-digital-infrastructure",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/pressroom/briskinfosec-to-exhibit-at-gisec-global-2026",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "mailto:contact@briskinfosec.com",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://wa.me/917305979248?text=Hi%20Briskinfosec%2C%20I%20would%20like%20to%20know%20more%20about%20your%20cybersecurity%20services.",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://chat.briskinfosec.com/?q=HI",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "mailto:contact@briskinfosec.com?subject=Security%20Assessment%20Inquiry",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/certin-empanelled-security-auditor",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/terms-and-conditions",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/privacy-policy",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.linkedin.com/company/briskinfosec-technology/",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://x.com/briskinfosec",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.youtube.com/@briskinfosec",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.facebook.com/briskinfosec",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.instagram.com/briskinfosec",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      },
+      {
+        "url": "https://www.briskinfosec.com/chat",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:31:10.057021",
+        "data": {
+          "discovered_from": "https://briskinfosec.com/admin"
+        }
+      }
+    ]
+  },
+  "timestamp": "2026-07-18T23:31:11.773300"
+}

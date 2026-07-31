@@ -1,0 +1,125 @@
+{
+  "input_endpoints": [
+    {
+      "type": "form",
+      "action": "https://jldemc.in/cms/users/index.php",
+      "method": "POST",
+      "fields": [
+        {
+          "name": "username",
+          "type": "text",
+          "required": true,
+          "value": ""
+        },
+        {
+          "name": "password",
+          "type": "password",
+          "required": true,
+          "value": "",
+          "sensitive": true
+        }
+      ],
+      "input_count": 2
+    },
+    {
+      "type": "form",
+      "action": "https://jldemc.in/cms/users/index.php",
+      "method": "POST",
+      "fields": [
+        {
+          "name": "email",
+          "type": "email",
+          "required": true,
+          "value": "",
+          "sensitive": true
+        },
+        {
+          "name": "contact",
+          "type": "text",
+          "required": true,
+          "value": ""
+        },
+        {
+          "name": "password",
+          "type": "password",
+          "required": true,
+          "value": "",
+          "sensitive": true
+        },
+        {
+          "name": "confirmpassword",
+          "type": "password",
+          "required": true,
+          "value": "",
+          "sensitive": true
+        }
+      ],
+      "input_count": 4
+    },
+    {
+      "type": "form",
+      "action": "https://jldemc.in/cms/users/index.php",
+      "method": "POST",
+      "fields": [
+        {
+          "name": "username",
+          "type": "text",
+          "required": true,
+          "value": ""
+        },
+        {
+          "name": "password",
+          "type": "password",
+          "required": true,
+          "value": "",
+          "sensitive": true
+        }
+      ],
+      "input_count": 2
+    },
+    {
+      "type": "form",
+      "action": "https://jldemc.in/cms/users/index.php",
+      "method": "POST",
+      "fields": [
+        {
+          "name": "email",
+          "type": "email",
+          "required": true,
+          "value": "",
+          "sensitive": true
+        },
+        {
+          "name": "contact",
+          "type": "text",
+          "required": true,
+          "value": ""
+        },
+        {
+          "name": "password",
+          "type": "password",
+          "required": true,
+          "value": "",
+          "sensitive": true
+        },
+        {
+          "name": "confirmpassword",
+          "type": "password",
+          "required": true,
+          "value": "",
+          "sensitive": true
+        }
+      ],
+      "input_count": 4
+    },
+    {
+      "type": "url_params",
+      "url": "http://fonts.googleapis.com/css?family=Ubuntu:400,500,700",
+      "params": [
+        "family"
+      ],
+      "param_count": 1
+    }
+  ],
+  "timestamp": "2026-07-19T00:39:43.863287"
+}

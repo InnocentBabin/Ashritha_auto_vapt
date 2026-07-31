@@ -1,0 +1,806 @@
+{
+  "endpoints": {
+    "urls": [
+      {
+        "url": "https://jldemc.in/cms/users/index.php",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:47:13.728735",
+        "data": {
+          "status_code": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "content_length": 5300
+        }
+      },
+      {
+        "url": "https://jldemc.in/cms/users/assets/css/bootstrap.css",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:47:13.739919",
+        "data": {
+          "discovered_from": "https://jldemc.in/cms/users/index.php"
+        }
+      },
+      {
+        "url": "https://jldemc.in/cms/users/assets/font-awesome/css/font-awesome.css",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:47:13.745709",
+        "data": {
+          "discovered_from": "https://jldemc.in/cms/users/index.php"
+        }
+      },
+      {
+        "url": "https://jldemc.in/cms/users/assets/css/style.css",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:47:13.745709",
+        "data": {
+          "discovered_from": "https://jldemc.in/cms/users/index.php"
+        }
+      },
+      {
+        "url": "https://jldemc.in/cms/users/assets/css/style-responsive.css",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:47:13.745709",
+        "data": {
+          "discovered_from": "https://jldemc.in/cms/users/index.php"
+        }
+      },
+      {
+        "url": "https://jldemc.in/cms/users/login.html#myModal",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:47:13.745709",
+        "data": {
+          "discovered_from": "https://jldemc.in/cms/users/index.php"
+        }
+      },
+      {
+        "url": "https://jldemc.in/cms/users/registration.php",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:47:13.745709",
+        "data": {
+          "discovered_from": "https://jldemc.in/cms/users/index.php"
+        }
+      },
+      {
+        "url": "http://jldemc.in/cms/",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/js/",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:22.063770",
+        "data": {
+          "status_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "content_length": 1469
+        }
+      },
+      {
+        "url": "https://jldemc.in/",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:22.077398",
+        "data": {
+          "discovered_from": "https://jldemc.in/js/"
+        }
+      },
+      {
+        "url": "https://jldemc.in/js/fancybox/",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:22.077398",
+        "data": {
+          "discovered_from": "https://jldemc.in/js/"
+        }
+      },
+      {
+        "url": "https://jldemc.in/js/functions.js",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:22.077398",
+        "data": {
+          "discovered_from": "https://jldemc.in/js/"
+        }
+      },
+      {
+        "url": "https://jldemc.in/js/jquery-1.8.0.min.js",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:22.077398",
+        "data": {
+          "discovered_from": "https://jldemc.in/js/"
+        }
+      },
+      {
+        "url": "https://jldemc.in/js/jquery-1.9.1.min.js",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:22.077398",
+        "data": {
+          "discovered_from": "https://jldemc.in/js/"
+        }
+      },
+      {
+        "url": "https://jldemc.in/js/jquery.flexslider-min.js",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:22.077398",
+        "data": {
+          "discovered_from": "https://jldemc.in/js/"
+        }
+      },
+      {
+        "url": "https://jldemc.in/js/jquery.simplePopup.js",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:22.077398",
+        "data": {
+          "discovered_from": "https://jldemc.in/js/"
+        }
+      },
+      {
+        "url": "https://jldemc.in/js/jssor.slider.debug.js",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:22.077398",
+        "data": {
+          "discovered_from": "https://jldemc.in/js/"
+        }
+      },
+      {
+        "url": "https://jldemc.in/js/jssor.slider.min.js",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:22.077398",
+        "data": {
+          "discovered_from": "https://jldemc.in/js/"
+        }
+      },
+      {
+        "url": "https://jldemc.in/js/jssor.slider.mini.js",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:22.077398",
+        "data": {
+          "discovered_from": "https://jldemc.in/js/"
+        }
+      },
+      {
+        "url": "https://jldemc.in/js/libs/",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:22.077398",
+        "data": {
+          "discovered_from": "https://jldemc.in/js/"
+        }
+      },
+      {
+        "url": "https://jldemc.in/js/modernizr.custom.js",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:22.077398",
+        "data": {
+          "discovered_from": "https://jldemc.in/js/"
+        }
+      },
+      {
+        "url": "https://jldemc.in/js/nct.html",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:22.077398",
+        "data": {
+          "discovered_from": "https://jldemc.in/js/"
+        }
+      },
+      {
+        "url": "https://jldemc.in/js/readme.html",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:22.077398",
+        "data": {
+          "discovered_from": "https://jldemc.in/js/"
+        }
+      },
+      {
+        "url": "https://jldemc.in/js/solo.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:22.077398",
+        "data": {
+          "discovered_from": "https://jldemc.in/js/"
+        }
+      },
+      {
+        "url": "https://jldemc.in/js/solohere.html",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:22.077398",
+        "data": {
+          "discovered_from": "https://jldemc.in/js/"
+        }
+      },
+      {
+        "url": "https://jldemc.in",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:23.099575",
+        "data": {
+          "status_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "content_length": 43778
+        }
+      },
+      {
+        "url": "http://fonts.googleapis.com/css?family=Ubuntu:400,500,700",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/index.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/about.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/am.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/chairman.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/principal.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/CSE1.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/EE.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/ECE.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/ME.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/CE.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/HUMANATIES.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/faculty.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/admission.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/admission.php#sa",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/admission.php#fs",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/infrastructure.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/essential.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/facilities.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/activities.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/placement.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/placement.php#pg",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/placement.php#t",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/gallery.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/contact_us.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/engineering.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/anti_ragging.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "http://oes.jldemc.in/",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/CSE.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in#tab1",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.749188",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in#tab2",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.765245",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in#tab3",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.765245",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://aicte.gov.in/",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.765245",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://makautwb.ac.in/",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.765245",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "http:\\\\www.makautexam.net",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.765245",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://wbjeeb.in/",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.765245",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "http://alumni.jldemc.in/index.html",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.765245",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://www.aicte-india.org/grievance",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.765245",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://www.aicte-india.org/feedback/index.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.765245",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/admission.php#ad",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.766488",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/facilities.php#f",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.766488",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/activities.php#tm",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.767594",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/activities.php#ce",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.767594",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/activities.php#cs",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.767594",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "https://jldemc.in/activities.php#ea",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.767594",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "http://www.aicte-india.org",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.767594",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      },
+      {
+        "url": "http://www.jldemc.in/CSE1.php",
+        "method": "GET",
+        "timestamp": "2026-07-19T00:39:43.767594",
+        "data": {
+          "discovered_from": "https://jldemc.in"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "form": {
+          "action": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "username",
+              "type": "text",
+              "required": true,
+              "value": ""
+            },
+            {
+              "name": "password",
+              "type": "password",
+              "required": true,
+              "value": "",
+              "sensitive": true
+            }
+          ]
+        },
+        "timestamp": "2026-07-18T23:43:08.452350"
+      },
+      {
+        "form": {
+          "action": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true,
+              "value": "",
+              "sensitive": true
+            },
+            {
+              "name": "contact",
+              "type": "text",
+              "required": true,
+              "value": ""
+            },
+            {
+              "name": "password",
+              "type": "password",
+              "required": true,
+              "value": "",
+              "sensitive": true
+            },
+            {
+              "name": "confirmpassword",
+              "type": "password",
+              "required": true,
+              "value": "",
+              "sensitive": true
+            }
+          ]
+        },
+        "timestamp": "2026-07-18T23:43:08.452350"
+      },
+      {
+        "form": {
+          "action": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "username",
+              "type": "text",
+              "required": true,
+              "value": ""
+            },
+            {
+              "name": "password",
+              "type": "password",
+              "required": true,
+              "value": "",
+              "sensitive": true
+            }
+          ]
+        },
+        "timestamp": "2026-07-18T23:47:13.739919"
+      },
+      {
+        "form": {
+          "action": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "email",
+              "type": "email",
+              "required": true,
+              "value": "",
+              "sensitive": true
+            },
+            {
+              "name": "contact",
+              "type": "text",
+              "required": true,
+              "value": ""
+            },
+            {
+              "name": "password",
+              "type": "password",
+              "required": true,
+              "value": "",
+              "sensitive": true
+            },
+            {
+              "name": "confirmpassword",
+              "type": "password",
+              "required": true,
+              "value": "",
+              "sensitive": true
+            }
+          ]
+        },
+        "timestamp": "2026-07-18T23:47:13.739919"
+      }
+    ],
+    "js_files": [
+      {
+        "url": "https://jldemc.in/js/jquery-1.8.0.min.js",
+        "content_preview": "/*! jQuery v@1.8.0 jquery.com | jquery.org/license */\r\n(function(a,b){function G(a){var b=F[a]={};return p.each(a.split(s),function(a,c){b[c]=!0}),b}function J(a,c,d){if(d===b&&a.nodeType===1){var e=\"data-\"+c.replace(I,\"-$1\").toLowerCase();d=a.getAttribute(e);if(typeof d==\"string\"){try{d=d===\"true\"?!0:d===\"false\"?!1:d===\"null\"?null:+d+\"\"===d?+d:H.test(d)?p.parseJSON(d):d}catch(f){}p.data(a,c,d)}else d=b}return d}function K(a){var b;for(b in a){if(b===\"data\"&&p.isEmptyObject(a[b]))continue;if(b!=",
+        "analysis": {},
+        "timestamp": "2026-07-19T00:39:30.460242"
+      },
+      {
+        "url": "https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js",
+        "content_preview": "/*! jQuery v2.1.3 | (c) 2005, 2014 jQuery Foundation, Inc. | jquery.org/license */\n!function(a,b){\"object\"==typeof module&&\"object\"==typeof module.exports?module.exports=a.document?b(a,!0):function(a){if(!a.document)throw new Error(\"jQuery requires a window with a document\");return b(a)}:b(a)}(\"undefined\"!=typeof window?window:this,function(a,b){var c=[],d=c.slice,e=c.concat,f=c.push,g=c.indexOf,h={},i=h.toString,j=h.hasOwnProperty,k={},l=a.document,m=\"2.1.3\",n=function(a,b){return new n.fn.init",
+        "analysis": {},
+        "timestamp": "2026-07-19T00:39:30.814861"
+      },
+      {
+        "url": "https://jldemc.in/swfobject.js",
+        "content_preview": "/*\tSWFObject v2.2 <http://code.google.com/p/swfobject/> \n\tis released under the MIT License <http://www.opensource.org/licenses/mit-license.php> \n*/\nvar swfobject=function(){var D=\"undefined\",r=\"object\",S=\"Shockwave Flash\",W=\"ShockwaveFlash.ShockwaveFlash\",q=\"application/x-shockwave-flash\",R=\"SWFObjectExprInst\",x=\"onreadystatechange\",O=window,j=document,t=navigator,T=false,U=[h],o=[],N=[],I=[],l,Q,E,B,J=false,a=false,n,G,m=true,M=function(){var aa=typeof j.getElementById!=D&&typeof j.getElements",
+        "analysis": {
+          "secrets": [],
+          "apis": [],
+          "urls": [
+            "http://www.opensource.org/licenses/mit-license.php"
+          ],
+          "suspicious_patterns": [],
+          "cloud_services": []
+        },
+        "timestamp": "2026-07-19T00:39:34.615473"
+      },
+      {
+        "url": "https://jldemc.in/jquery-1.7.2.min.js",
+        "content_preview": "/*! jQuery v1.7.2 jquery.com | jquery.org/license */\n(function(a,b){function cy(a){return f.isWindow(a)?a:a.nodeType===9?a.defaultView||a.parentWindow:!1}function cu(a){if(!cj[a]){var b=c.body,d=f(\"<\"+a+\">\").appendTo(b),e=d.css(\"display\");d.remove();if(e===\"none\"||e===\"\"){ck||(ck=c.createElement(\"iframe\"),ck.frameBorder=ck.width=ck.height=0),b.appendChild(ck);if(!cl||!ck.createElement)cl=(ck.contentWindow||ck.contentDocument).document,cl.write((f.support.boxModel?\"<!doctype html>\":\"\")+\"<html><bo",
+        "analysis": {},
+        "timestamp": "2026-07-19T00:39:38.002180"
+      },
+      {
+        "url": "https://jldemc.in/js/jquery.flexslider-min.js",
+        "content_preview": "/*\n * jQuery FlexSlider v1.8\n * http://flex.madebymufffin.com\n * Copyright 2011, Tyler Smith\n */\n(function(a){a.flexslider=function(c,b){var d=c;d.init=function(){d.vars=a.extend({},a.flexslider.defaults,b);d.data(\"flexslider\",true);d.container=a(\".slides\",d);d.slides=a(\".slides > li\",d);d.count=d.slides.length;d.animating=false;d.currentSlide=d.vars.slideToStart;d.animatingTo=d.currentSlide;d.atEnd=(d.currentSlide==0)?true:false;d.eventType=(\"ontouchstart\" in document.documentElement)?\"touchsta",
+        "analysis": {},
+        "timestamp": "2026-07-19T00:39:38.991965"
+      },
+      {
+        "url": "https://jldemc.in/js/functions.js",
+        "content_preview": "$(function() {\n\t$(document).on('focusin', '.field, textarea', function() {\n\t\tif(this.title==this.value) {\n\t\t\tthis.value = '';\n\t\t}\n\t}).on('focusout', '.field, textarea', function(){\n\t\tif(this.value=='') {\n\t\t\tthis.value = this.title;\n\t\t}\n\t});\n\n\t$('#navigation ul li:first-child').addClass('first');\n\t$('.footer-nav ul li:first-child').addClass('first');\n\n\t$('#navigation a.nav-btn').click(function(){\n\t\t$(this).closest('#navigation').find('ul').slideToggle()\n\t\t$(this).find('span').toggleClass('active'",
+        "analysis": {
+          "secrets": [],
+          "apis": [],
+          "urls": [],
+          "suspicious_patterns": [],
+          "cloud_services": []
+        },
+        "timestamp": "2026-07-19T00:39:39.978051"
+      },
+      {
+        "url": "https://jldemc.in/js/fancybox/jquery.fancybox.js",
+        "content_preview": " /*!\r\n * fancyBox - jQuery Plugin\r\n * version: 2.0.3 (29/11/2011)\r\n * @requires jQuery v1.6 or later\r\n *\r\n * Examples at http://fancyapps.com/fancybox/\r\n * License: www.fancyapps.com/fancybox/#license\r\n *\r\n * Copyright 2011 Janis Skarnelis - janis@fancyapps.com\r\n *\r\n */\r\n(function (window, document, $) {\r\n\tvar W = $(window),\r\n\t\tD = $(document),\r\n\t\tF = $.fancybox = function () {\r\n\t\t\tF.open.apply( this, arguments );\r\n\t\t},\r\n\t\tdidResize = false,\r\n\t\tresizeTimer = null;\r\n\r\n\t$.extend(F, {\r\n\t\t// The cur",
+        "analysis": {},
+        "timestamp": "2026-07-19T00:39:41.289044"
+      },
+      {
+        "url": "https://jldemc.in/js/fancybox/jquery.fancybox-buttons.js",
+        "content_preview": " /*!\r\n * Buttons helper for fancyBox\r\n * version: 1.0.1\r\n * @requires fancyBox v2.0 or later\r\n *\r\n * Usage: \r\n *     $(\".fancybox\").fancybox({\r\n *         buttons: {}\r\n *     });\r\n * \r\n * Options:\r\n *     tpl - HTML template\r\n * \r\n */\r\n(function ($) {\r\n\t//shortcut for fancyBox object\r\n\tvar F = $.fancybox;\r\n\r\n\t//Add helper object\r\n\tF.helpers.buttons = {\r\n\t\ttpl: '<div id=\"fancybox-buttons\"><ul><li><a class=\"btnPrev\" title=\"Previous\" href=\"javascript:$.fancybox.prev();\">Previous</a></li><li><a clas",
+        "analysis": {},
+        "timestamp": "2026-07-19T00:39:41.890854"
+      },
+      {
+        "url": "https://jldemc.in/js/fancybox/jquery.fancybox-thumbs.js",
+        "content_preview": " /*!\r\n * Thumbnail helper for fancyBox\r\n * version: 1.0.1\r\n * @requires fancyBox v2.0 or later\r\n *\r\n * Usage: \r\n *     $(\".fancybox\").fancybox({\r\n *         thumbs: {\r\n *             width\t: 50,\r\n *             height\t: 50\r\n *         }\r\n *     });\r\n * \r\n * Options:\r\n *     width - thumbnail width\r\n *     height - thumbnail height\r\n *     source - function to obtain the URL of the thumbnail image\r\n * \r\n */\r\n(function ($) {\r\n\t//Shortcut for fancyBox object\r\n\tvar F = $.fancybox;\r\n\r\n\t//Add helper o",
+        "analysis": {},
+        "timestamp": "2026-07-19T00:39:42.509816"
+      },
+      {
+        "url": "https://jldemc.in/js/fancybox/jquery.easing-1.3.pack.js",
+        "content_preview": "/*\r\n * jQuery Easing v1.3 - http://gsgd.co.uk/sandbox/jquery/easing/\r\n *\r\n * Uses the built in easing capabilities added In jQuery 1.1\r\n * to offer multiple easing options\r\n *\r\n * TERMS OF USE - jQuery Easing\r\n * \r\n * Open source under the BSD License. \r\n * \r\n * Copyright © 2008 George McGinley Smith\r\n * All rights reserved.\r\n * \r\n * Redistribution and use in source and binary forms, with or without modification, \r\n * are permitted provided that the following conditions are met:\r\n * \r\n * Redistr",
+        "analysis": {},
+        "timestamp": "2026-07-19T00:39:43.151838"
+      },
+      {
+        "url": "https://jldemc.in/js/fancybox/jquery.mousewheel-3.0.6.pack.js",
+        "content_preview": "/*! Copyright (c) 2011 Brandon Aaron (http://brandonaaron.net)\r\n * Licensed under the MIT License (LICENSE.txt).\r\n *\r\n * Thanks to: http://adomas.org/javascript-mouse-wheel/ for some pointers.\r\n * Thanks to: Mathias Bank(http://www.mathias-bank.de) for a scope bug fix.\r\n * Thanks to: Seamus Leahy for adding deltaX and deltaY\r\n *\r\n * Version: 3.0.6\r\n * \r\n * Requires: 1.2.2+\r\n */\r\n(function(d){function e(a){var b=a||window.event,c=[].slice.call(arguments,1),f=0,e=0,g=0,a=d.event.fix(b);a.type=\"mou",
+        "analysis": {},
+        "timestamp": "2026-07-19T00:39:43.744393"
+      }
+    ],
+    "api_endpoints": [],
+    "static_files": [],
+    "params": {}
+  },
+  "metadata": {
+    "total_urls": 73,
+    "total_forms": 4,
+    "total_js": 11,
+    "total_apis": 0,
+    "timestamp": "2026-07-19T00:39:43.813226"
+  }
+}

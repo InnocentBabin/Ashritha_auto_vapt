@@ -1,0 +1,136 @@
+{
+  "attack_targets": {
+    "attack_targets": {
+      "sql_injection": [],
+      "xss": [
+        {
+          "url": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "field": "email",
+          "field_type": "text"
+        },
+        {
+          "url": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "field": "email",
+          "field_type": "text"
+        },
+        {
+          "url": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "field": "email",
+          "field_type": "text"
+        },
+        {
+          "url": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "field": "email",
+          "field_type": "text"
+        },
+        {
+          "url": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "field": "email",
+          "field_type": "text"
+        },
+        {
+          "url": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "field": "email",
+          "field_type": "text"
+        },
+        {
+          "url": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "field": "email",
+          "field_type": "text"
+        },
+        {
+          "url": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "field": "email",
+          "field_type": "text"
+        },
+        {
+          "url": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "field": "email",
+          "field_type": "text"
+        },
+        {
+          "url": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "field": "email",
+          "field_type": "text"
+        },
+        {
+          "url": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "field": "email",
+          "field_type": "text"
+        },
+        {
+          "url": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "field": "email",
+          "field_type": "text"
+        },
+        {
+          "url": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "field": "email",
+          "field_type": "text"
+        },
+        {
+          "url": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "field": "email",
+          "field_type": "text"
+        },
+        {
+          "url": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "field": "email",
+          "field_type": "text"
+        },
+        {
+          "url": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "field": "email",
+          "field_type": "text"
+        },
+        {
+          "url": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "field": "email",
+          "field_type": "text"
+        },
+        {
+          "url": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "field": "email",
+          "field_type": "text"
+        },
+        {
+          "url": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "field": "email",
+          "field_type": "text"
+        },
+        {
+          "url": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "field": "email",
+          "field_type": "text"
+        }
+      ],
+      "command_injection": [],
+      "path_traversal": [],
+      "idor": [],
+      "file_upload": []
+    },
+    "authenticated_endpoints": [],
+    "public_endpoints": []
+  },
+  "timestamp": "2026-07-18T23:58:47.542282"
+}

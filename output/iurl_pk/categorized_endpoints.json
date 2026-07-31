@@ -1,0 +1,99 @@
+{
+  "categorized_endpoints": {
+    "authentication": [
+      {
+        "url": "https://iurl.pk/user/login",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:58:18.715569",
+        "data": {
+          "status_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "content_length": 12881
+        }
+      },
+      {
+        "url": "https://iurl.pk/user/register",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:58:47.514153",
+        "data": {
+          "discovered_from": "https://iurl.pk/user/login"
+        }
+      },
+      {
+        "url": "https://iurl.pk/user/login/forgot",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:58:47.514153",
+        "data": {
+          "discovered_from": "https://iurl.pk/user/login"
+        }
+      },
+      {
+        "url": "https://iurl.pk/user/login/facebook",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:58:47.514153",
+        "data": {
+          "discovered_from": "https://iurl.pk/user/login"
+        }
+      },
+      {
+        "url": "https://iurl.pk/user/login/google",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:58:47.514153",
+        "data": {
+          "discovered_from": "https://iurl.pk/user/login"
+        }
+      }
+    ],
+    "api": [],
+    "admin": [],
+    "dashboard": [],
+    "static": [
+      {
+        "url": "https://iurl.pk/static/frontend/libs/fontawesome/all.min.css",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:53:12.288624",
+        "data": {
+          "discovered_from": "https://iurl.pk/user/login"
+        }
+      },
+      {
+        "url": "https://iurl.pk/static/frontend/libs/select2/dist/css/select2.min.css",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:53:12.288624",
+        "data": {
+          "discovered_from": "https://iurl.pk/user/login"
+        }
+      },
+      {
+        "url": "https://iurl.pk/static/frontend/libs/cookieconsent/cookieconsent.css",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:53:12.288624",
+        "data": {
+          "discovered_from": "https://iurl.pk/user/login"
+        }
+      },
+      {
+        "url": "https://iurl.pk/static/frontend/css/style.min.css",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:53:12.288624",
+        "data": {
+          "discovered_from": "https://iurl.pk/user/login"
+        }
+      }
+    ],
+    "user_input": [],
+    "data_endpoints": [],
+    "file_uploads": [],
+    "other": [
+      {
+        "url": "https://iurl.pk",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:58:47.514153",
+        "data": {
+          "discovered_from": "https://iurl.pk/user/login"
+        }
+      }
+    ]
+  },
+  "timestamp": "2026-07-18T23:58:47.539773"
+}

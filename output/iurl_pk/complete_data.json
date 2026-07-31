@@ -1,0 +1,1596 @@
+{
+  "target": {
+    "url": "https://iurl.pk/user/login",
+    "folder": "iurl_pk",
+    "scan_time": "2026-07-18T23:58:47.514153"
+  },
+  "endpoints": {
+    "urls": [
+      {
+        "url": "https://iurl.pk/user/login",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:58:18.715569",
+        "data": {
+          "status_code": 200,
+          "content_type": "text/html; charset=utf-8",
+          "content_length": 12881
+        }
+      },
+      {
+        "url": "https://iurl.pk/static/frontend/libs/fontawesome/all.min.css",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:53:12.288624",
+        "data": {
+          "discovered_from": "https://iurl.pk/user/login"
+        }
+      },
+      {
+        "url": "https://iurl.pk/static/frontend/libs/select2/dist/css/select2.min.css",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:53:12.288624",
+        "data": {
+          "discovered_from": "https://iurl.pk/user/login"
+        }
+      },
+      {
+        "url": "https://iurl.pk/static/frontend/libs/cookieconsent/cookieconsent.css",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:53:12.288624",
+        "data": {
+          "discovered_from": "https://iurl.pk/user/login"
+        }
+      },
+      {
+        "url": "https://iurl.pk/static/frontend/css/style.min.css",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:53:12.288624",
+        "data": {
+          "discovered_from": "https://iurl.pk/user/login"
+        }
+      },
+      {
+        "url": "https://iurl.pk",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:58:47.514153",
+        "data": {
+          "discovered_from": "https://iurl.pk/user/login"
+        }
+      },
+      {
+        "url": "https://iurl.pk/user/register",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:58:47.514153",
+        "data": {
+          "discovered_from": "https://iurl.pk/user/login"
+        }
+      },
+      {
+        "url": "https://iurl.pk/user/login/forgot",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:58:47.514153",
+        "data": {
+          "discovered_from": "https://iurl.pk/user/login"
+        }
+      },
+      {
+        "url": "https://iurl.pk/user/login/facebook",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:58:47.514153",
+        "data": {
+          "discovered_from": "https://iurl.pk/user/login"
+        }
+      },
+      {
+        "url": "https://iurl.pk/user/login/google",
+        "method": "GET",
+        "timestamp": "2026-07-18T23:58:47.514153",
+        "data": {
+          "discovered_from": "https://iurl.pk/user/login"
+        }
+      }
+    ],
+    "forms": [
+      {
+        "form": {
+          "action": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "email",
+              "type": "text",
+              "required": false,
+              "value": ""
+            },
+            {
+              "name": "password",
+              "type": "password",
+              "required": false,
+              "value": "",
+              "sensitive": true
+            },
+            {
+              "name": "rememberme",
+              "type": "checkbox",
+              "required": false,
+              "value": ""
+            },
+            {
+              "name": "_token",
+              "type": "hidden",
+              "required": false,
+              "value": "$2y$10$J9FrT.yPDTGDJQ9oGIo0xu5p3P8gMkdY9FIgxrfJOW.k2ItAY6h0q"
+            }
+          ]
+        },
+        "timestamp": "2026-07-18T23:53:12.288624"
+      },
+      {
+        "form": {
+          "action": "https://iurl.pk/user/login/auth",
+          "method": "POST",
+          "fields": [
+            {
+              "name": "email",
+              "type": "text",
+              "required": false,
+              "value": ""
+            },
+            {
+              "name": "password",
+              "type": "password",
+              "required": false,
+              "value": "",
+              "sensitive": true
+            },
+            {
+              "name": "rememberme",
+              "type": "checkbox",
+              "required": false,
+              "value": ""
+            },
+            {
+              "name": "_token",
+              "type": "hidden",
+              "required": false,
+              "value": "$2y$10$Yn5qrYy/sE1iO9V95vB8WeDGhffa.R1yBG3ZEQm0RhEjf6mY1YVT."
+            }
+          ]
+        },
+        "timestamp": "2026-07-18T23:58:47.511477"
+      }
+    ],
+    "js_files": [
+      {
+        "url": "https://www.google.com/recaptcha/api.js?hl=en&render=6LdNSWoaAAAAADXG4GbfguTiqGDWIJFecBO-bB0G",
+        "content_preview": "/* PLEASE DO NOT COPY AND PASTE THIS CODE. */(function(){var w=window,C='___grecaptcha_cfg',cfg=w[C]=w[C]||{},N='grecaptcha';var gr=w[N]=w[N]||{};gr.ready=gr.ready||function(f){(cfg['fns']=cfg['fns']||[]).push(f);};w['__recaptcha_api']='https://www.google.com/recaptcha/api2/';(cfg['render']=cfg['render']||[]).push('6LdNSWoaAAAAADXG4GbfguTiqGDWIJFecBO-bB0G');(cfg['anchor-ms']=cfg['anchor-ms']||[]).push(20000);(cfg['execute-ms']=cfg['execute-ms']||[]).push(30000);w['__google_recaptcha_client']=tru",
+        "analysis": {
+          "secrets": [
+            {
+              "type": "api_key",
+              "value": "6LdNSWoaAAAAADXG4GbfguTiqGDWIJFecBO-bB0G",
+              "line": 12,
+              "file": "https://www.google.com/recaptcha/api.js?hl=en&render=6LdNSWoaAAAAADXG4GbfguTiqGDWIJFecBO-bB0G"
+            },
+            {
+              "type": "api_key",
+              "value": "sha384-DMJucfgjcmtc4a8x9gFfPgwoWXK",
+              "line": 23,
+              "file": "https://www.google.com/recaptcha/api.js?hl=en&render=6LdNSWoaAAAAADXG4GbfguTiqGDWIJFecBO-bB0G"
+            }
+          ],
+          "apis": [],
+          "urls": [
+            "https://www.google.com/recaptcha/api2/"
+          ],
+          "suspicious_patterns": [],
+          "functions": [],
+          "variables": []
+        },
+        "timestamp": "2026-07-18T23:58:19.949408"
+      },
+      {
+        "url": "https://www.google.com/recaptcha/api.js?hl=en&render=6LdNSWoaAAAAADXG4GbfguTiqGDWIJFecBO-bB0G",
+        "content_preview": "/* PLEASE DO NOT COPY AND PASTE THIS CODE. */(function(){var w=window,C='___grecaptcha_cfg',cfg=w[C]=w[C]||{},N='grecaptcha';var gr=w[N]=w[N]||{};gr.ready=gr.ready||function(f){(cfg['fns']=cfg['fns']||[]).push(f);};w['__recaptcha_api']='https://www.google.com/recaptcha/api2/';(cfg['render']=cfg['render']||[]).push('6LdNSWoaAAAAADXG4GbfguTiqGDWIJFecBO-bB0G');(cfg['anchor-ms']=cfg['anchor-ms']||[]).push(20000);(cfg['execute-ms']=cfg['execute-ms']||[]).push(30000);w['__google_recaptcha_client']=tru",
+        "analysis": {
+          "secrets": [
+            {
+              "type": "api_key",
+              "value": "6LdNSWoaAAAAADXG4GbfguTiqGDWIJFecBO-bB0G",
+              "line": 12,
+              "file": "https://www.google.com/recaptcha/api.js?hl=en&render=6LdNSWoaAAAAADXG4GbfguTiqGDWIJFecBO-bB0G"
+            },
+            {
+              "type": "api_key",
+              "value": "sha384-DMJucfgjcmtc4a8x9gFfPgwoWXK",
+              "line": 23,
+              "file": "https://www.google.com/recaptcha/api.js?hl=en&render=6LdNSWoaAAAAADXG4GbfguTiqGDWIJFecBO-bB0G"
+            }
+          ],
+          "apis": [],
+          "urls": [
+            "https://www.google.com/recaptcha/api2/"
+          ],
+          "suspicious_patterns": [],
+          "functions": [],
+          "variables": []
+        },
+        "timestamp": "2026-07-18T23:58:19.949408"
+      },
+      {
+        "url": "https://iurl.pk/static/bundle.pack.js",
+        "content_preview": "!function(e,t){\"use strict\";\"object\"==typeof module&&\"object\"==typeof module.exports?module.exports=e.document?t(e,!0):function(e){if(!e.document)throw new Error(\"jQuery requires a window with a document\");return t(e)}:t(e)}(\"undefined\"!=typeof window?window:this,function(C,e){\"use strict\";var t=[],r=Object.getPrototypeOf,s=t.slice,g=t.flat?function(e){return t.flat.call(e)}:function(e){return t.concat.apply([],e)},u=t.push,i=t.indexOf,n={},o=n.toString,v=n.hasOwnProperty,a=v.toString,l=a.call(O",
+        "analysis": {
+          "secrets": [
+            {
+              "type": "api_key",
+              "value": "getTransitionDurationFromElement",
+              "line": 3305,
+              "file": "https://iurl.pk/static/bundle.pack.js"
+            },
+            {
+              "type": "api_key",
+              "value": "select2-results__options--nested",
+              "line": 7987,
+              "file": "https://iurl.pk/static/bundle.pack.js"
+            },
+            {
+              "type": "api_key",
+              "value": "select2-results__option--highlighted",
+              "line": 8047,
+              "file": "https://iurl.pk/static/bundle.pack.js"
+            },
+            {
+              "type": "api_key",
+              "value": "select2-selection__choice__remove",
+              "line": 8216,
+              "file": "https://iurl.pk/static/bundle.pack.js"
+            },
+            {
+              "type": "api_key",
+              "value": "select2-results__option--load-more",
+              "line": 9699,
+              "file": "https://iurl.pk/static/bundle.pack.js"
+            }
+          ],
+          "apis": [],
+          "urls": [
+            "http://www.w3.org/TR/SVG11/feature#BasicStructure",
+            "http://www.w3.org/2000/svg",
+            "https://feathericons.com"
+          ],
+          "suspicious_patterns": [],
+          "functions": [],
+          "variables": []
+        },
+        "timestamp": "2026-07-18T23:58:31.803999"
+      },
+      {
+        "url": "https://iurl.pk/static/bundle.pack.js",
+        "content_preview": "!function(e,t){\"use strict\";\"object\"==typeof module&&\"object\"==typeof module.exports?module.exports=e.document?t(e,!0):function(e){if(!e.document)throw new Error(\"jQuery requires a window with a document\");return t(e)}:t(e)}(\"undefined\"!=typeof window?window:this,function(C,e){\"use strict\";var t=[],r=Object.getPrototypeOf,s=t.slice,g=t.flat?function(e){return t.flat.call(e)}:function(e){return t.concat.apply([],e)},u=t.push,i=t.indexOf,n={},o=n.toString,v=n.hasOwnProperty,a=v.toString,l=a.call(O",
+        "analysis": {
+          "secrets": [
+            {
+              "type": "api_key",
+              "value": "getTransitionDurationFromElement",
+              "line": 3305,
+              "file": "https://iurl.pk/static/bundle.pack.js"
+            },
+            {
+              "type": "api_key",
+              "value": "select2-results__options--nested",
+              "line": 7987,
+              "file": "https://iurl.pk/static/bundle.pack.js"
+            },
+            {
+              "type": "api_key",
+              "value": "select2-results__option--highlighted",
+              "line": 8047,
+              "file": "https://iurl.pk/static/bundle.pack.js"
+            },
+            {
+              "type": "api_key",
+              "value": "select2-selection__choice__remove",
+              "line": 8216,
+              "file": "https://iurl.pk/static/bundle.pack.js"
+            },
+            {
+              "type": "api_key",
+              "value": "select2-results__option--load-more",
+              "line": 9699,
+              "file": "https://iurl.pk/static/bundle.pack.js"
+            }
+          ],
+          "apis": [],
+          "urls": [
+            "http://www.w3.org/TR/SVG11/feature#BasicStructure",
+            "http://www.w3.org/2000/svg",
+            "https://feathericons.com"
+          ],
+          "suspicious_patterns": [],
+          "functions": [],
+          "variables": []
+        },
+        "timestamp": "2026-07-18T23:58:31.803999"
+      },
+      {
+        "url": "https://iurl.pk/static/frontend/libs/feather-icons/dist/feather.min.js",
+        "content_preview": "!function(e,n){\"object\"==typeof exports&&\"object\"==typeof module?module.exports=n():\"function\"==typeof define&&define.amd?define([],n):\"object\"==typeof exports?exports.feather=n():e.feather=n()}(\"undefined\"!=typeof self?self:this,function(){return function(e){var n={};function i(t){if(n[t])return n[t].exports;var l=n[t]={i:t,l:!1,exports:{}};return e[t].call(l.exports,l,l.exports,i),l.l=!0,l.exports}return i.m=e,i.c=n,i.d=function(e,n,t){i.o(e,n)||Object.defineProperty(e,n,{configurable:!1,enume",
+        "analysis": {
+          "secrets": [],
+          "apis": [],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://jedwatson.github.io/classnames",
+            "https://feathericons.com"
+          ],
+          "suspicious_patterns": [],
+          "functions": [],
+          "variables": []
+        },
+        "timestamp": "2026-07-18T23:58:34.141078"
+      },
+      {
+        "url": "https://iurl.pk/static/frontend/libs/feather-icons/dist/feather.min.js",
+        "content_preview": "!function(e,n){\"object\"==typeof exports&&\"object\"==typeof module?module.exports=n():\"function\"==typeof define&&define.amd?define([],n):\"object\"==typeof exports?exports.feather=n():e.feather=n()}(\"undefined\"!=typeof self?self:this,function(){return function(e){var n={};function i(t){if(n[t])return n[t].exports;var l=n[t]={i:t,l:!1,exports:{}};return e[t].call(l.exports,l,l.exports,i),l.l=!0,l.exports}return i.m=e,i.c=n,i.d=function(e,n,t){i.o(e,n)||Object.defineProperty(e,n,{configurable:!1,enume",
+        "analysis": {
+          "secrets": [],
+          "apis": [],
+          "urls": [
+            "http://www.w3.org/2000/svg",
+            "http://jedwatson.github.io/classnames",
+            "https://feathericons.com"
+          ],
+          "suspicious_patterns": [],
+          "functions": [],
+          "variables": []
+        },
+        "timestamp": "2026-07-18T23:58:34.141078"
+      },
+      {
+        "url": "https://iurl.pk/static/frontend/js/app.min.js",
+        "content_preview": "\"use strict\";function livesearch(){let t=$(\"[data-trigger=faqsearchbox]\").val();$(\".accordion\").each(function(){$(this).text().toLowerCase().includes(t.toLowerCase())?$(this).removeClass(\"d-none\"):$(this).addClass(\"d-none\")})}let path=location.pathname.substring(1);path&&$('.nav-link[href$=\"'+path+'\"]').addClass(\"active\"),$(\".code-selector\").hide(),$(\".code-selector[data-id=curl]\").fadeIn(\"fast\"),$(\".code-lang a\").click(function(t){t.preventDefault();let e=$(this).attr(\"href\");$(\".code-lang a\").",
+        "analysis": {
+          "secrets": [],
+          "apis": [],
+          "urls": [],
+          "suspicious_patterns": [],
+          "functions": [],
+          "variables": []
+        },
+        "timestamp": "2026-07-18T23:58:37.034873"
+      },
+      {
+        "url": "https://iurl.pk/static/frontend/js/app.min.js",
+        "content_preview": "\"use strict\";function livesearch(){let t=$(\"[data-trigger=faqsearchbox]\").val();$(\".accordion\").each(function(){$(this).text().toLowerCase().includes(t.toLowerCase())?$(this).removeClass(\"d-none\"):$(this).addClass(\"d-none\")})}let path=location.pathname.substring(1);path&&$('.nav-link[href$=\"'+path+'\"]').addClass(\"active\"),$(\".code-selector\").hide(),$(\".code-selector[data-id=curl]\").fadeIn(\"fast\"),$(\".code-lang a\").click(function(t){t.preventDefault();let e=$(this).attr(\"href\");$(\".code-lang a\").",
+        "analysis": {
+          "secrets": [],
+          "apis": [],
+          "urls": [],
+          "suspicious_patterns": [],
+          "functions": [],
+          "variables": []
+        },
+        "timestamp": "2026-07-18T23:58:37.034873"
+      },
+      {
+        "url": "https://iurl.pk/static/custom.min.js?v=1.1",
+        "content_preview": "function quickshortener(){$(\"#quickshortener\").length>0&&!$(\"#quickshortener\").hasClass(\"show\")&&new bootstrap.Modal(\"#quickshortener\").show()}function initautocomplete(){var t=[{value:\"utm_source\",data:\"utm_source\"},{value:\"utm_medium\",data:\"utm_medium\"},{value:\"utm_campaign\",data:\"utm_campaign\"},{value:\"utm_term\",data:\"utm_term\"},{value:\"utm_content\",data:\"utm_content\"},{value:\"tag\",data:\"tag\"}];$().devbridgeAutocomplete&&$(\"[data-trigger=autofillparam]\").devbridgeAutocomplete({lookup:t})}func",
+        "analysis": {
+          "secrets": [],
+          "apis": [],
+          "urls": [
+            "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd"
+          ],
+          "suspicious_patterns": [],
+          "functions": [],
+          "variables": []
+        },
+        "timestamp": "2026-07-18T23:58:38.180323"
+      },
+      {
+        "url": "https://iurl.pk/static/custom.min.js?v=1.1",
+        "content_preview": "function quickshortener(){$(\"#quickshortener\").length>0&&!$(\"#quickshortener\").hasClass(\"show\")&&new bootstrap.Modal(\"#quickshortener\").show()}function initautocomplete(){var t=[{value:\"utm_source\",data:\"utm_source\"},{value:\"utm_medium\",data:\"utm_medium\"},{value:\"utm_campaign\",data:\"utm_campaign\"},{value:\"utm_term\",data:\"utm_term\"},{value:\"utm_content\",data:\"utm_content\"},{value:\"tag\",data:\"tag\"}];$().devbridgeAutocomplete&&$(\"[data-trigger=autofillparam]\").devbridgeAutocomplete({lookup:t})}func",
+        "analysis": {
+          "secrets": [],
+          "apis": [],
+          "urls": [
+            "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd"
+          ],
+          "suspicious_patterns": [],
+          "functions": [],
+          "variables": []
+        },
+        "timestamp": "2026-07-18T23:58:38.180323"
+      },
+      {
+        "url": "https://iurl.pk/static/server.min.js?v=1.1",
+        "content_preview": "function refreshlinks(e=null){if($(\"#link-holder\").length<1)return!1;e?e.forEach(function(e){$.ajax({type:\"GET\",url:$(\"#link-holder\").data(\"fetch\")+\"?id=\"+e,success:function(t){$(\"#link-\"+e).html(t),feather.replace()}})}):$.ajax({type:\"GET\",url:$(\"#link-holder\").data(\"refresh\"),success:function(e){$(\"#link-holder\").html(e),feather.replace()}})}function triggerShortModal(e){$(\"#successModal #modal-input\").text(e),$(\"#successModal .modal-qr p\").html('<img src=\"'+e+'/qr\" width=\"200\" class=\"rounded-",
+        "analysis": {
+          "secrets": [],
+          "apis": [],
+          "urls": [],
+          "suspicious_patterns": [],
+          "functions": [],
+          "variables": []
+        },
+        "timestamp": "2026-07-18T23:58:38.919546"
+      },
+      {
+        "url": "https://iurl.pk/static/server.min.js?v=1.1",
+        "content_preview": "function refreshlinks(e=null){if($(\"#link-holder\").length<1)return!1;e?e.forEach(function(e){$.ajax({type:\"GET\",url:$(\"#link-holder\").data(\"fetch\")+\"?id=\"+e,success:function(t){$(\"#link-\"+e).html(t),feather.replace()}})}):$.ajax({type:\"GET\",url:$(\"#link-holder\").data(\"refresh\"),success:function(e){$(\"#link-holder\").html(e),feather.replace()}})}function triggerShortModal(e){$(\"#successModal #modal-input\").text(e),$(\"#successModal .modal-qr p\").html('<img src=\"'+e+'/qr\" width=\"200\" class=\"rounded-",
+        "analysis": {
+          "secrets": [],
+          "apis": [],
+          "urls": [],
+          "suspicious_patterns": [],
+          "functions": [],
+          "variables": []
+        },
+        "timestamp": "2026-07-18T23:58:38.919546"
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "content_preview": "\n// Copyright 2012 Google Inc. All rights reserved.\n \n(function(){\n\nvar data = {\n\"resource\": {\n  \"version\":\"1\",\n  \n  \"macros\":[{\"function\":\"__e\"}],\n  \"tags\":[{\"function\":\"__ogt_1p_data_v2\",\"priority\":2,\"vtp_cityType\":\"CSS_SELECTOR\",\"vtp_manualEmailEnabled\":false,\"vtp_firstNameType\":\"CSS_SELECTOR\",\"vtp_countryType\":\"CSS_SELECTOR\",\"vtp_cityValue\":\"\",\"vtp_isAutoEnabled\":true,\"vtp_autoCollectExclusionSelectors\":[\"list\",[\"map\",\"exclusionSelector\",\"\"]],\"vtp_emailType\":\"CSS_SELECTOR\",\"vtp_regionType\":\"",
+        "analysis": {
+          "secrets": [
+            {
+              "type": "api_key",
+              "value": "vtp_autoCollectExclusionSelectors",
+              "line": 21,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "allow_ad_personalization_signals",
+              "line": 401,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "is_sgtm_ga_ads_conversion_study_control_group",
+              "line": 551,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "epgO95Eh8ANGhkNofA30FD0QyiMOT6kw8efG",
+              "line": 864,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "eyIwIjoiSU4iLCIxIjoiSU4tVE4iLCIyIjpmYWxzZSwiMyI6Imdvb2dsZS5jby5pbiIsIjQiOiIiLCI1Ijp0cnVlLCI2IjpmYWxzZSwiNyI6ImFkX3N0b3JhZ2V8YW5hbHl0aWNzX3N0b3JhZ2V8YWRfdXNlcl9kYXRhfGFkX3BlcnNvbmFsaXphdGlvbiIsIjkiOmZhbHNlfQ",
+              "line": 869,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "BP2RqzWDh8CGtimZ9ulTvOg7OolDEMcstzyReCr4S2kUioJ4kxE4qYOmtwoEcQeWivXFr3Sp2fPiVwDSIJKNukU",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "dec3fb9e-94ec-41a7-bbf8-8c53bb9cbd1d",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "BKyCXgGDjipFvsprwTIdaQ7O9ieLD6E3O3",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "Yti0aVWKCCdyUaxn4aW1BvmfVRhD9rjS1oI4oBICreVrTyjoiW3I",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "cde8d9c3-9d9a-419f-bf18-64ef139b8978",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "BIP3ZwV91tk5AmTGLpl3Z2nd9zyT8DEp",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "cd1255cc-c3f1-49a0-8893-aa8c7dca08c0",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "ecLGt2Cnx88eF8wB1cDjj829gdNlYZPD17r",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "aa1c1483-b497-45ae-9eb0-0931adb83584",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "ApH6eHhLR6aCdASAY5uk87oH9v0F5K8owWiGQRUi6a2t1YQ1nOU1wE5",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "5470f5c6-aa96-4e4d-b966-f237e5464c38",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "NHZg1sxd38RtciRpRUtIRPgQAAACCeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGV0YWdtYW5hZ2VyLmNvbTo0NDMiLCJmZWF0dXJlIjoiU2hhcmVkV29ya2VyRXh0ZW5kZWRMaWZldGltZSIsImV4cGlyeSI6MTc3NjcyOTYwMCwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ",
+              "line": 911,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_",
+              "line": 3950,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "disable_merchant_reported_purchases",
+              "line": 4524,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "enhanced_conversions_automatic_settings",
+              "line": 4540,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "is_fl_fallback_conversion_flow_allowed",
+              "line": 4759,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "local_storage_aw_conversion_counters",
+              "line": 4780,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "SHARED_USER_ID_SET_AFTER_REQUEST",
+              "line": 4886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "INVALID_GA4_LAST_EVENT_TIMESTAMP",
+              "line": 4889,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "GA4_STALE_SESSION_COOKIE_SELECTED",
+              "line": 4891,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "GA_ADS_LINK_BEFORE_CONVERSION_MARKING",
+              "line": 4899,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",
+              "line": 7597,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "LEGACY_ENHANCED_CONVERSION_JS_VARIABLE",
+              "line": 11346,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "FLOODLIGHT_COUNTING_METHOD_UNKNOWN",
+              "line": 11351,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "FLOODLIGHT_COUNTING_METHOD_STANDARD",
+              "line": 11352,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "FLOODLIGHT_COUNTING_METHOD_UNIQUE",
+              "line": 11353,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "FLOODLIGHT_COUNTING_METHOD_PER_SESSION",
+              "line": 11354,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "FLOODLIGHT_COUNTING_METHOD_TRANSACTIONS",
+              "line": 11355,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "FLOODLIGHT_COUNTING_METHOD_ITEMS_SOLD",
+              "line": 11356,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "FORM_INTERACTION_PERMISSION_DENIED",
+              "line": 11358,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "GPP_ERROR_STRING_IS_DEPRECATED_SPEC",
+              "line": 16882,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "GPP_ERROR_STRING_EXPECTED_APPLICATION_SECTION_ARRAY",
+              "line": 16890,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "GPP_ERROR_STRING_LISTENER_REGISTRATION_TIMEOUT",
+              "line": 16927,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "GPP_ERROR_STRING_REMOVE_EVENT_LISTENER_ERROR",
+              "line": 16937,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "enableAutoEventOnElementVisibility",
+              "line": 17955,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "enableAutoEventOnFormInteraction",
+              "line": 17964,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "enableAutoEventOnYouTubeActivity",
+              "line": 18029,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "unsubscribeFromCrossContainerData",
+              "line": 20619,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            }
+          ],
+          "apis": [
+            "https://www.google.com/ccm/geo"
+          ],
+          "urls": [
+            "https://pagead2.googlesyndication.com/pagead/gen_204?id=tcfe",
+            "https://www.google.com/ccm/geo",
+            "https://www.googleadservices.com",
+            "https://ad.doubleclick.net/activity;",
+            "https://m.youtube.com",
+            "https://www.googletagmanager.com/static/service_worker/",
+            "https://www.google.com",
+            "https://www.google.com/",
+            "https://www.googletagmanager.com/",
+            "https://adservice.google.com/pagead/regclk",
+            "https://pagead2.googlesyndication.com",
+            "https://www.googletagmanager.com",
+            "https://www.youtube.com",
+            "https://ade.googlesyndication.com"
+          ],
+          "suspicious_patterns": [],
+          "functions": [],
+          "variables": []
+        },
+        "timestamp": "2026-07-18T23:58:47.509905"
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "content_preview": "\n// Copyright 2012 Google Inc. All rights reserved.\n \n(function(){\n\nvar data = {\n\"resource\": {\n  \"version\":\"1\",\n  \n  \"macros\":[{\"function\":\"__e\"}],\n  \"tags\":[{\"function\":\"__ogt_1p_data_v2\",\"priority\":2,\"vtp_cityType\":\"CSS_SELECTOR\",\"vtp_manualEmailEnabled\":false,\"vtp_firstNameType\":\"CSS_SELECTOR\",\"vtp_countryType\":\"CSS_SELECTOR\",\"vtp_cityValue\":\"\",\"vtp_isAutoEnabled\":true,\"vtp_autoCollectExclusionSelectors\":[\"list\",[\"map\",\"exclusionSelector\",\"\"]],\"vtp_emailType\":\"CSS_SELECTOR\",\"vtp_regionType\":\"",
+        "analysis": {
+          "secrets": [
+            {
+              "type": "api_key",
+              "value": "vtp_autoCollectExclusionSelectors",
+              "line": 21,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "allow_ad_personalization_signals",
+              "line": 401,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "is_sgtm_ga_ads_conversion_study_control_group",
+              "line": 551,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "epgO95Eh8ANGhkNofA30FD0QyiMOT6kw8efG",
+              "line": 864,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "eyIwIjoiSU4iLCIxIjoiSU4tVE4iLCIyIjpmYWxzZSwiMyI6Imdvb2dsZS5jby5pbiIsIjQiOiIiLCI1Ijp0cnVlLCI2IjpmYWxzZSwiNyI6ImFkX3N0b3JhZ2V8YW5hbHl0aWNzX3N0b3JhZ2V8YWRfdXNlcl9kYXRhfGFkX3BlcnNvbmFsaXphdGlvbiIsIjkiOmZhbHNlfQ",
+              "line": 869,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "BP2RqzWDh8CGtimZ9ulTvOg7OolDEMcstzyReCr4S2kUioJ4kxE4qYOmtwoEcQeWivXFr3Sp2fPiVwDSIJKNukU",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "dec3fb9e-94ec-41a7-bbf8-8c53bb9cbd1d",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "BKyCXgGDjipFvsprwTIdaQ7O9ieLD6E3O3",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "Yti0aVWKCCdyUaxn4aW1BvmfVRhD9rjS1oI4oBICreVrTyjoiW3I",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "cde8d9c3-9d9a-419f-bf18-64ef139b8978",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "BIP3ZwV91tk5AmTGLpl3Z2nd9zyT8DEp",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "cd1255cc-c3f1-49a0-8893-aa8c7dca08c0",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "ecLGt2Cnx88eF8wB1cDjj829gdNlYZPD17r",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "aa1c1483-b497-45ae-9eb0-0931adb83584",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "ApH6eHhLR6aCdASAY5uk87oH9v0F5K8owWiGQRUi6a2t1YQ1nOU1wE5",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "5470f5c6-aa96-4e4d-b966-f237e5464c38",
+              "line": 886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "NHZg1sxd38RtciRpRUtIRPgQAAACCeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGV0YWdtYW5hZ2VyLmNvbTo0NDMiLCJmZWF0dXJlIjoiU2hhcmVkV29ya2VyRXh0ZW5kZWRMaWZldGltZSIsImV4cGlyeSI6MTc3NjcyOTYwMCwiaXNUaGlyZFBhcnR5Ijp0cnVlfQ",
+              "line": 911,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_",
+              "line": 3950,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "disable_merchant_reported_purchases",
+              "line": 4524,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "enhanced_conversions_automatic_settings",
+              "line": 4540,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "is_fl_fallback_conversion_flow_allowed",
+              "line": 4759,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "local_storage_aw_conversion_counters",
+              "line": 4780,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "SHARED_USER_ID_SET_AFTER_REQUEST",
+              "line": 4886,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "INVALID_GA4_LAST_EVENT_TIMESTAMP",
+              "line": 4889,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "GA4_STALE_SESSION_COOKIE_SELECTED",
+              "line": 4891,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "GA_ADS_LINK_BEFORE_CONVERSION_MARKING",
+              "line": 4899,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",
+              "line": 7597,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "LEGACY_ENHANCED_CONVERSION_JS_VARIABLE",
+              "line": 11346,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "FLOODLIGHT_COUNTING_METHOD_UNKNOWN",
+              "line": 11351,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "FLOODLIGHT_COUNTING_METHOD_STANDARD",
+              "line": 11352,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "FLOODLIGHT_COUNTING_METHOD_UNIQUE",
+              "line": 11353,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "FLOODLIGHT_COUNTING_METHOD_PER_SESSION",
+              "line": 11354,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "FLOODLIGHT_COUNTING_METHOD_TRANSACTIONS",
+              "line": 11355,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "FLOODLIGHT_COUNTING_METHOD_ITEMS_SOLD",
+              "line": 11356,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "FORM_INTERACTION_PERMISSION_DENIED",
+              "line": 11358,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "GPP_ERROR_STRING_IS_DEPRECATED_SPEC",
+              "line": 16882,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "GPP_ERROR_STRING_EXPECTED_APPLICATION_SECTION_ARRAY",
+              "line": 16890,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "GPP_ERROR_STRING_LISTENER_REGISTRATION_TIMEOUT",
+              "line": 16927,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "GPP_ERROR_STRING_REMOVE_EVENT_LISTENER_ERROR",
+              "line": 16937,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "enableAutoEventOnElementVisibility",
+              "line": 17955,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "enableAutoEventOnFormInteraction",
+              "line": 17964,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "enableAutoEventOnYouTubeActivity",
+              "line": 18029,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            },
+            {
+              "type": "api_key",
+              "value": "unsubscribeFromCrossContainerData",
+              "line": 20619,
+              "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1"
+            }
+          ],
+          "apis": [
+            "https://www.google.com/ccm/geo"
+          ],
+          "urls": [
+            "https://pagead2.googlesyndication.com/pagead/gen_204?id=tcfe",
+            "https://www.google.com/ccm/geo",
+            "https://www.googleadservices.com",
+            "https://ad.doubleclick.net/activity;",
+            "https://m.youtube.com",
+            "https://www.googletagmanager.com/static/service_worker/",
+            "https://www.google.com",
+            "https://www.google.com/",
+            "https://www.googletagmanager.com/",
+            "https://adservice.google.com/pagead/regclk",
+            "https://pagead2.googlesyndication.com",
+            "https://www.googletagmanager.com",
+            "https://www.youtube.com",
+            "https://ade.googlesyndication.com"
+          ],
+          "suspicious_patterns": [],
+          "functions": [],
+          "variables": []
+        },
+        "timestamp": "2026-07-18T23:58:47.509905"
+      }
+    ],
+    "api_endpoints": [
+      {
+        "url": "https://www.google.com/ccm/geo",
+        "method": "GET",
+        "params": {},
+        "timestamp": "2026-07-18T23:58:47.509905"
+      }
+    ],
+    "static_files": [],
+    "params": {}
+  },
+  "js_analysis": {
+    "files": [],
+    "secrets_found": [
+      {
+        "file": "https://www.google.com/recaptcha/api.js?hl=en&render=6LdNSWoaAAAAADXG4GbfguTiqGDWIJFecBO-bB0G",
+        "type": "api_key",
+        "value": "6LdNSWoaAAAAADXG4GbfguTiqGDWIJFecBO-bB0G",
+        "line": 12,
+        "timestamp": "2026-07-18T23:58:19.946884"
+      },
+      {
+        "file": "https://www.google.com/recaptcha/api.js?hl=en&render=6LdNSWoaAAAAADXG4GbfguTiqGDWIJFecBO-bB0G",
+        "type": "api_key",
+        "value": "sha384-DMJucfgjcmtc4a8x9gFfPgwoWXK",
+        "line": 23,
+        "timestamp": "2026-07-18T23:58:19.949408"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "getTransitionDurationFromElement",
+        "line": 3305,
+        "timestamp": "2026-07-18T23:58:31.438954"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "getTransitionDurationFromElement",
+        "line": 3377,
+        "timestamp": "2026-07-18T23:58:31.444240"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "getTransitionDurationFromElement",
+        "line": 3619,
+        "timestamp": "2026-07-18T23:58:31.458066"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "getTransitionDurationFromElement",
+        "line": 3707,
+        "timestamp": "2026-07-18T23:58:31.460085"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "getTransitionDurationFromElement",
+        "line": 3729,
+        "timestamp": "2026-07-18T23:58:31.460085"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "getTransitionDurationFromElement",
+        "line": 4869,
+        "timestamp": "2026-07-18T23:58:31.515737"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "getTransitionDurationFromElement",
+        "line": 4891,
+        "timestamp": "2026-07-18T23:58:31.517102"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "getTransitionDurationFromElement",
+        "line": 4910,
+        "timestamp": "2026-07-18T23:58:31.517102"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "getTransitionDurationFromElement",
+        "line": 4943,
+        "timestamp": "2026-07-18T23:58:31.520042"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "getTransitionDurationFromElement",
+        "line": 4951,
+        "timestamp": "2026-07-18T23:58:31.522597"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "getTransitionDurationFromElement",
+        "line": 5201,
+        "timestamp": "2026-07-18T23:58:31.525461"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "getTransitionDurationFromElement",
+        "line": 5214,
+        "timestamp": "2026-07-18T23:58:31.525461"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "getTransitionDurationFromElement",
+        "line": 5631,
+        "timestamp": "2026-07-18T23:58:31.556208"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "getTransitionDurationFromElement",
+        "line": 5697,
+        "timestamp": "2026-07-18T23:58:31.560646"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "getTransitionDurationFromElement",
+        "line": 5721,
+        "timestamp": "2026-07-18T23:58:31.560646"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "select2-results__options--nested",
+        "line": 7987,
+        "timestamp": "2026-07-18T23:58:31.699415"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "select2-results__option--highlighted",
+        "line": 8047,
+        "timestamp": "2026-07-18T23:58:31.701647"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "select2-results__option--highlighted",
+        "line": 8068,
+        "timestamp": "2026-07-18T23:58:31.705425"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "select2-results__option--highlighted",
+        "line": 8074,
+        "timestamp": "2026-07-18T23:58:31.707010"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "select2-selection__choice__remove",
+        "line": 8216,
+        "timestamp": "2026-07-18T23:58:31.713997"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "select2-selection__choice__remove",
+        "line": 8233,
+        "timestamp": "2026-07-18T23:58:31.713997"
+      },
+      {
+        "file": "https://iurl.pk/static/bundle.pack.js",
+        "type": "api_key",
+        "value": "select2-results__option--load-more",
+        "line": 9699,
+        "timestamp": "2026-07-18T23:58:31.776322"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "vtp_autoCollectExclusionSelectors",
+        "line": 21,
+        "timestamp": "2026-07-18T23:58:46.633287"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "allow_ad_personalization_signals",
+        "line": 401,
+        "timestamp": "2026-07-18T23:58:46.649250"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "is_sgtm_ga_ads_conversion_study_control_group",
+        "line": 551,
+        "timestamp": "2026-07-18T23:58:46.649250"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "epgO95Eh8ANGhkNofA30FD0QyiMOT6kw8efG",
+        "line": 864,
+        "timestamp": "2026-07-18T23:58:46.665664"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "eyIwIjoiSU4iLCIxIjoiSU4tVE4iLCIyIjpmYWxzZSwiMyI6Imdvb2dsZS5jby5pbiIsIjQiOiIiLCI1Ijp0cnVlLCI2IjpmYWxz",
+        "line": 869,
+        "timestamp": "2026-07-18T23:58:46.665664"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "BP2RqzWDh8CGtimZ9ulTvOg7OolDEMcstzyReCr4S2kUioJ4kxE4qYOmtwoEcQeWivXFr3Sp2fPiVwDSIJKNukU",
+        "line": 886,
+        "timestamp": "2026-07-18T23:58:46.665664"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "dec3fb9e-94ec-41a7-bbf8-8c53bb9cbd1d",
+        "line": 886,
+        "timestamp": "2026-07-18T23:58:46.665664"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "BKyCXgGDjipFvsprwTIdaQ7O9ieLD6E3O3",
+        "line": 886,
+        "timestamp": "2026-07-18T23:58:46.665664"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "Yti0aVWKCCdyUaxn4aW1BvmfVRhD9rjS1oI4oBICreVrTyjoiW3I",
+        "line": 886,
+        "timestamp": "2026-07-18T23:58:46.665664"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "cde8d9c3-9d9a-419f-bf18-64ef139b8978",
+        "line": 886,
+        "timestamp": "2026-07-18T23:58:46.665664"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "BIP3ZwV91tk5AmTGLpl3Z2nd9zyT8DEp",
+        "line": 886,
+        "timestamp": "2026-07-18T23:58:46.665664"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "cd1255cc-c3f1-49a0-8893-aa8c7dca08c0",
+        "line": 886,
+        "timestamp": "2026-07-18T23:58:46.665664"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "ecLGt2Cnx88eF8wB1cDjj829gdNlYZPD17r",
+        "line": 886,
+        "timestamp": "2026-07-18T23:58:46.674489"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "aa1c1483-b497-45ae-9eb0-0931adb83584",
+        "line": 886,
+        "timestamp": "2026-07-18T23:58:46.674489"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "ApH6eHhLR6aCdASAY5uk87oH9v0F5K8owWiGQRUi6a2t1YQ1nOU1wE5",
+        "line": 886,
+        "timestamp": "2026-07-18T23:58:46.674489"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "5470f5c6-aa96-4e4d-b966-f237e5464c38",
+        "line": 886,
+        "timestamp": "2026-07-18T23:58:46.674489"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "NHZg1sxd38RtciRpRUtIRPgQAAACCeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGV0YWdtYW5hZ2VyLmNvbTo0NDMiLCJmZWF",
+        "line": 911,
+        "timestamp": "2026-07-18T23:58:46.675507"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_",
+        "line": 3950,
+        "timestamp": "2026-07-18T23:58:46.759951"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "allow_ad_personalization_signals",
+        "line": 4464,
+        "timestamp": "2026-07-18T23:58:46.778135"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "disable_merchant_reported_purchases",
+        "line": 4524,
+        "timestamp": "2026-07-18T23:58:46.778135"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "enhanced_conversions_automatic_settings",
+        "line": 4540,
+        "timestamp": "2026-07-18T23:58:46.778135"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "is_fl_fallback_conversion_flow_allowed",
+        "line": 4759,
+        "timestamp": "2026-07-18T23:58:46.794562"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "is_sgtm_ga_ads_conversion_study_control_group",
+        "line": 4771,
+        "timestamp": "2026-07-18T23:58:46.794562"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "local_storage_aw_conversion_counters",
+        "line": 4780,
+        "timestamp": "2026-07-18T23:58:46.794562"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "SHARED_USER_ID_SET_AFTER_REQUEST",
+        "line": 4886,
+        "timestamp": "2026-07-18T23:58:46.794562"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "INVALID_GA4_LAST_EVENT_TIMESTAMP",
+        "line": 4889,
+        "timestamp": "2026-07-18T23:58:46.794562"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "GA4_STALE_SESSION_COOKIE_SELECTED",
+        "line": 4891,
+        "timestamp": "2026-07-18T23:58:46.794562"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "GA_ADS_LINK_BEFORE_CONVERSION_MARKING",
+        "line": 4899,
+        "timestamp": "2026-07-18T23:58:46.794562"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789",
+        "line": 7597,
+        "timestamp": "2026-07-18T23:58:46.952335"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_",
+        "line": 11123,
+        "timestamp": "2026-07-18T23:58:47.075060"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_",
+        "line": 11123,
+        "timestamp": "2026-07-18T23:58:47.075060"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_",
+        "line": 11129,
+        "timestamp": "2026-07-18T23:58:47.077080"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_",
+        "line": 11132,
+        "timestamp": "2026-07-18T23:58:47.077080"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_",
+        "line": 11132,
+        "timestamp": "2026-07-18T23:58:47.077080"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_",
+        "line": 11153,
+        "timestamp": "2026-07-18T23:58:47.078823"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_",
+        "line": 11153,
+        "timestamp": "2026-07-18T23:58:47.078823"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_",
+        "line": 11158,
+        "timestamp": "2026-07-18T23:58:47.078823"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_",
+        "line": 11169,
+        "timestamp": "2026-07-18T23:58:47.078823"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "LEGACY_ENHANCED_CONVERSION_JS_VARIABLE",
+        "line": 11346,
+        "timestamp": "2026-07-18T23:58:47.078823"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "FLOODLIGHT_COUNTING_METHOD_UNKNOWN",
+        "line": 11351,
+        "timestamp": "2026-07-18T23:58:47.078823"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "FLOODLIGHT_COUNTING_METHOD_STANDARD",
+        "line": 11352,
+        "timestamp": "2026-07-18T23:58:47.088336"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "FLOODLIGHT_COUNTING_METHOD_UNIQUE",
+        "line": 11353,
+        "timestamp": "2026-07-18T23:58:47.088336"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "FLOODLIGHT_COUNTING_METHOD_PER_SESSION",
+        "line": 11354,
+        "timestamp": "2026-07-18T23:58:47.088336"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "FLOODLIGHT_COUNTING_METHOD_TRANSACTIONS",
+        "line": 11355,
+        "timestamp": "2026-07-18T23:58:47.088336"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "FLOODLIGHT_COUNTING_METHOD_ITEMS_SOLD",
+        "line": 11356,
+        "timestamp": "2026-07-18T23:58:47.088336"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "FORM_INTERACTION_PERMISSION_DENIED",
+        "line": 11358,
+        "timestamp": "2026-07-18T23:58:47.090360"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "GPP_ERROR_STRING_IS_DEPRECATED_SPEC",
+        "line": 16882,
+        "timestamp": "2026-07-18T23:58:47.305542"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "GPP_ERROR_STRING_EXPECTED_APPLICATION_SECTION_ARRAY",
+        "line": 16890,
+        "timestamp": "2026-07-18T23:58:47.305542"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "GPP_ERROR_STRING_LISTENER_REGISTRATION_TIMEOUT",
+        "line": 16927,
+        "timestamp": "2026-07-18T23:58:47.305542"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "GPP_ERROR_STRING_REMOVE_EVENT_LISTENER_ERROR",
+        "line": 16937,
+        "timestamp": "2026-07-18T23:58:47.308496"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "enableAutoEventOnElementVisibility",
+        "line": 17955,
+        "timestamp": "2026-07-18T23:58:47.351424"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "enableAutoEventOnFormInteraction",
+        "line": 17964,
+        "timestamp": "2026-07-18T23:58:47.351424"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "enableAutoEventOnYouTubeActivity",
+        "line": 18029,
+        "timestamp": "2026-07-18T23:58:47.358043"
+      },
+      {
+        "file": "https://www.googletagmanager.com/gtag/js?id=UA-179535575-1",
+        "type": "api_key",
+        "value": "unsubscribeFromCrossContainerData",
+        "line": 20619,
+        "timestamp": "2026-07-18T23:58:47.475381"
+      },
+      {
+        "file": "https://iurl.pk/user/login",
+        "type": "api_key",
+        "value": "6LdNSWoaAAAAADXG4GbfguTiqGDWIJFecBO-bB0G",
+        "line": 3,
+        "timestamp": "2026-07-18T23:58:47.514153"
+      },
+      {
+        "file": "https://iurl.pk/user/login",
+        "type": "api_key",
+        "value": "6LdNSWoaAAAAADXG4GbfguTiqGDWIJFecBO-bB0G",
+        "line": 3,
+        "timestamp": "2026-07-18T23:58:47.514153"
+      }
+    ],
+    "apis_detected": [],
+    "suspicious_patterns": []
+  },
+  "metadata": {
+    "total_urls": 10,
+    "total_forms": 2,
+    "total_js": 14,
+    "total_apis": 1,
+    "total_secrets": 80,
+    "timestamp": "2026-07-18T23:58:47.514153"
+  }
+}

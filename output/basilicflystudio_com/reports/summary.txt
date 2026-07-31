@@ -1,0 +1,96 @@
+============================================================
+VAPT RECONNAISSANCE REPORT
+============================================================
+Target: https://basilicflystudio.com
+Folder: basilicflystudio_com
+Generated: 2026-07-19T00:30:47.708285
+
+SUMMARY STATISTICS:
+  - Total URLs discovered: 192
+  - Total Forms found: 4
+  - Total JS files: 217
+  - Total API endpoints: 3
+  - Secrets found: 0
+
+AUTHENTICATION ENDPOINTS:
+  - https://basilicflystudio.com/wp-content/mu-plugins/wpcomsh/jetpack_vendor/automattic/jetpack-connection/dist/jetpack-sso-login.css?minify=false&ver=8.7.9-alpha
+  - https://basilicflystudio.com/wp-login.php?action=jetpack-sso&redirect_to=https%3A%2F%2Fbasilicflystudio.com%2Fwp-admin%2F
+  - https://basilicflystudio.com/wp-login.php?redirect_to=https%3A%2F%2Fbasilicflystudio.com%2Fwp-admin%2F&reauth=1&jetpack-sso-show-default-form=1
+  - https://basilicflystudio.com/wp-login.php?redirect_to=https%3A%2F%2Fbasilicflystudio.com%2Fwp-admin%2F&reauth=1&jetpack-sso-show-default-form=0
+  - https://basilicflystudio.com/wp-login.php?action=lostpassword
+
+ADMIN ENDPOINTS (HIGH PRIORITY):
+  - https://basilicflystudio.com/admin
+  - https://www.googletagmanager.com
+  - https://basilicflystudio.com/wp-login.php?action=jetpack-sso&redirect_to=https%3A%2F%2Fbasilicflystudio.com%2Fwp-admin%2F
+  - https://basilicflystudio.com/wp-login.php?redirect_to=https%3A%2F%2Fbasilicflystudio.com%2Fwp-admin%2F&reauth=1&jetpack-sso-show-default-form=1
+  - https://basilicflystudio.com/wp-login.php?redirect_to=https%3A%2F%2Fbasilicflystudio.com%2Fwp-admin%2F&reauth=1&jetpack-sso-show-default-form=0
+
+API ENDPOINTS:
+  - GET https://www.google.com/ccm/geo
+  - GET ${elementorProFrontend.config.urls.rest}elementor-pro/v1/refresh-loop
+  - GET http://www.webdesign-flash.ro
+
+USER INPUT ENDPOINTS (VULNERABLE TO INJECTION):
+  - FORM: https://basilicflystudio.com/wp-login.php
+    Fields: log, pwd, rememberme, wp-submit, redirect_to, testcookie
+  - FORM: https://basilicflystudio.com/wp-login.php
+    Fields: log, pwd, rememberme, wp-submit, redirect_to, testcookie
+  - FORM: https://basilicflystudio.com/wp-login.php
+    Fields: log, pwd, rememberme, wp-submit, redirect_to, testcookie
+  - FORM: https://basilicflystudio.com/wp-login.php
+    Fields: log, pwd, rememberme, wp-submit, redirect_to, testcookie
+  - URL: https://basilicflystudio.com/wp-content/mu-plugins/wpcomsh/jetpack_vendor/automattic/jetpack-connection/dist/jetpack-sso-login.css?minify=false&ver=8.7.9-alpha
+    Params: minify, ver
+  - URL: https://i0.wp.com/basilicflystudio.com/wp-content/uploads/2024/12/Final-Logo_17.07.2025_black%404x.png?fit=32%2C29&ssl=1
+    Params: fit, ssl
+  - URL: https://i0.wp.com/basilicflystudio.com/wp-content/uploads/2024/12/Final-Logo_17.07.2025_black%404x.png?fit=192%2C172&ssl=1
+    Params: fit, ssl
+  - URL: https://i0.wp.com/basilicflystudio.com/wp-content/uploads/2024/12/Final-Logo_17.07.2025_black%404x.png?fit=180%2C161&ssl=1
+    Params: fit, ssl
+  - URL: https://basilicflystudio.com/wp-login.php?action=jetpack-sso&redirect_to=https%3A%2F%2Fbasilicflystudio.com%2Fwp-admin%2F
+    Params: action, redirect_to
+  - URL: https://basilicflystudio.com/wp-login.php?redirect_to=https%3A%2F%2Fbasilicflystudio.com%2Fwp-admin%2F&reauth=1&jetpack-sso-show-default-form=1
+    Params: redirect_to, reauth, jetpack-sso-show-default-form
+  - ... and 63 more input endpoints
+
+SECURITY ISSUES DETECTED:
+  - [Medium] Missing CSRF protection in form: https://basilicflystudio.com/wp-login.php
+  - [Medium] Missing CSRF protection in form: https://basilicflystudio.com/wp-login.php
+  - [Medium] Missing CSRF protection in form: https://basilicflystudio.com/wp-login.php
+  - [Medium] Missing CSRF protection in form: https://basilicflystudio.com/wp-login.php
+
+RECOMMENDATIONS:
+  - Test authentication endpoints for:
+      -> Brute force attacks
+      -> Weak password policies
+      -> Session management issues
+  - PRIORITY: Test admin endpoints for:
+      -> Insecure direct object references (IDOR)
+      -> Broken access control
+      -> Privilege escalation
+  - PRIORITIZE INPUT ENDPOINTS for:
+      -> SQL Injection
+      -> Cross-Site Scripting (XSS)
+      -> Command Injection
+      -> Path Traversal
+  - TEST API ENDPOINTS for:
+      -> Broken object level authorization
+      -> Excessive data exposure
+      -> Mass assignment
+  - CHECK SECURITY HEADERS:
+      -> Content-Security-Policy
+      -> X-Frame-Options
+      -> Strict-Transport-Security
+      -> X-Content-Type-Options
+
+============================================================
+OUTPUT FILES LOCATION:
+  - Base Directory: output/basilicflystudio_com/
+  - Endpoints:      output/basilicflystudio_com/endpoints/
+  - JS Analysis:    output/basilicflystudio_com/js_analysis/
+  - Reports:        output/basilicflystudio_com/reports/
+  - Attacks:        output/basilicflystudio_com/attacks/
+============================================================
+RECONNAISSANCE COMPLETE
+============================================================

@@ -1,0 +1,61 @@
+============================================================
+VAPT RECONNAISSANCE REPORT
+============================================================
+Target: https://jldemc.in
+Folder: jldemc_in
+Generated: 2026-07-19T00:39:43.859958
+
+SUMMARY STATISTICS:
+  - Total URLs discovered: 73
+  - Total Forms found: 4
+  - Total JS files: 11
+  - Total API endpoints: 0
+  - Secrets found: 0
+
+AUTHENTICATION ENDPOINTS:
+  - https://jldemc.in/cms/users/login.html#myModal
+
+USER INPUT ENDPOINTS (VULNERABLE TO INJECTION):
+  - FORM: https://jldemc.in/cms/users/index.php
+    Fields: username, password
+  - FORM: https://jldemc.in/cms/users/index.php
+    Fields: email, contact, password, confirmpassword
+  - FORM: https://jldemc.in/cms/users/index.php
+    Fields: username, password
+  - FORM: https://jldemc.in/cms/users/index.php
+    Fields: email, contact, password, confirmpassword
+  - URL: http://fonts.googleapis.com/css?family=Ubuntu:400,500,700
+    Params: family
+
+SECURITY ISSUES DETECTED:
+  - [Medium] Missing CSRF protection in form: https://jldemc.in/cms/users/index.php
+  - [Medium] Missing CSRF protection in form: https://jldemc.in/cms/users/index.php
+  - [Medium] Missing CSRF protection in form: https://jldemc.in/cms/users/index.php
+  - [Medium] Missing CSRF protection in form: https://jldemc.in/cms/users/index.php
+
+RECOMMENDATIONS:
+  - Test authentication endpoints for:
+      -> Brute force attacks
+      -> Weak password policies
+      -> Session management issues
+  - PRIORITIZE INPUT ENDPOINTS for:
+      -> SQL Injection
+      -> Cross-Site Scripting (XSS)
+      -> Command Injection
+      -> Path Traversal
+  - CHECK SECURITY HEADERS:
+      -> Content-Security-Policy
+      -> X-Frame-Options
+      -> Strict-Transport-Security
+      -> X-Content-Type-Options
+
+============================================================
+OUTPUT FILES LOCATION:
+  - Base Directory: output/jldemc_in/
+  - Endpoints:      output/jldemc_in/endpoints/
+  - JS Analysis:    output/jldemc_in/js_analysis/
+  - Reports:        output/jldemc_in/reports/
+  - Attacks:        output/jldemc_in/attacks/
+============================================================
+RECONNAISSANCE COMPLETE
+============================================================

@@ -1,0 +1,1776 @@
+{
+  "attack_targets": {
+    "attack_targets": {
+      "sql_injection": [
+        {
+          "url": "http://fonts.googleapis.com/css?family=Ubuntu:400,500,700",
+          "method": "GET",
+          "params": [
+            "family"
+          ]
+        }
+      ],
+      "xss": [
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "username",
+          "field_type": "text"
+        },
+        {
+          "url": "https://jldemc.in/cms/users/index.php",
+          "method": "POST",
+          "field": "contact",
+          "field_type": "text"
+        }
+      ],
+      "command_injection": [],
+      "path_traversal": [],
+      "idor": [],
+      "file_upload": []
+    },
+    "authenticated_endpoints": [],
+    "public_endpoints": []
+  },
+  "timestamp": "2026-07-19T00:39:43.835061"
+}

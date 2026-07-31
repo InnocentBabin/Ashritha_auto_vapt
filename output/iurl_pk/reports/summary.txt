@@ -1,0 +1,226 @@
+============================================================
+VAPT RECONNAISSANCE REPORT
+============================================================
+Target: https://iurl.pk/user/login
+Folder: iurl_pk
+Generated: 2026-07-18T23:58:47.549104
+
+SUMMARY STATISTICS:
+  - Total URLs discovered: 10
+  - Total Forms found: 2
+  - Total JS files: 14
+  - Total API endpoints: 1
+  - Secrets found: 80
+
+SECRETS DISCOVERED (CRITICAL):
+  - api_key: 6LdNSWoaAAAAADXG4GbfguTiqGDWIJFecBO-bB0G
+    File: https://www.google.com/recaptcha/api.js?hl=en&render=6LdNSWoaAAAAADXG4GbfguTiqGDWIJFecBO-bB0G (Line: 12)
+  - api_key: sha384-DMJucfgjcmtc4a8x9gFfPgwoWXK
+    File: https://www.google.com/recaptcha/api.js?hl=en&render=6LdNSWoaAAAAADXG4GbfguTiqGDWIJFecBO-bB0G (Line: 23)
+  - api_key: getTransitionDurationFromElement
+    File: https://iurl.pk/static/bundle.pack.js (Line: 3305)
+  - api_key: getTransitionDurationFromElement
+    File: https://iurl.pk/static/bundle.pack.js (Line: 3377)
+  - api_key: getTransitionDurationFromElement
+    File: https://iurl.pk/static/bundle.pack.js (Line: 3619)
+  - api_key: getTransitionDurationFromElement
+    File: https://iurl.pk/static/bundle.pack.js (Line: 3707)
+  - api_key: getTransitionDurationFromElement
+    File: https://iurl.pk/static/bundle.pack.js (Line: 3729)
+  - api_key: getTransitionDurationFromElement
+    File: https://iurl.pk/static/bundle.pack.js (Line: 4869)
+  - api_key: getTransitionDurationFromElement
+    File: https://iurl.pk/static/bundle.pack.js (Line: 4891)
+  - api_key: getTransitionDurationFromElement
+    File: https://iurl.pk/static/bundle.pack.js (Line: 4910)
+  - api_key: getTransitionDurationFromElement
+    File: https://iurl.pk/static/bundle.pack.js (Line: 4943)
+  - api_key: getTransitionDurationFromElement
+    File: https://iurl.pk/static/bundle.pack.js (Line: 4951)
+  - api_key: getTransitionDurationFromElement
+    File: https://iurl.pk/static/bundle.pack.js (Line: 5201)
+  - api_key: getTransitionDurationFromElement
+    File: https://iurl.pk/static/bundle.pack.js (Line: 5214)
+  - api_key: getTransitionDurationFromElement
+    File: https://iurl.pk/static/bundle.pack.js (Line: 5631)
+  - api_key: getTransitionDurationFromElement
+    File: https://iurl.pk/static/bundle.pack.js (Line: 5697)
+  - api_key: getTransitionDurationFromElement
+    File: https://iurl.pk/static/bundle.pack.js (Line: 5721)
+  - api_key: select2-results__options--nested
+    File: https://iurl.pk/static/bundle.pack.js (Line: 7987)
+  - api_key: select2-results__option--highlighted
+    File: https://iurl.pk/static/bundle.pack.js (Line: 8047)
+  - api_key: select2-results__option--highlighted
+    File: https://iurl.pk/static/bundle.pack.js (Line: 8068)
+  - api_key: select2-results__option--highlighted
+    File: https://iurl.pk/static/bundle.pack.js (Line: 8074)
+  - api_key: select2-selection__choice__remove
+    File: https://iurl.pk/static/bundle.pack.js (Line: 8216)
+  - api_key: select2-selection__choice__remove
+    File: https://iurl.pk/static/bundle.pack.js (Line: 8233)
+  - api_key: select2-results__option--load-more
+    File: https://iurl.pk/static/bundle.pack.js (Line: 9699)
+  - api_key: vtp_autoCollectExclusionSelectors
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 21)
+  - api_key: allow_ad_personalization_signals
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 401)
+  - api_key: is_sgtm_ga_ads_conversion_study_control_group
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 551)
+  - api_key: epgO95Eh8ANGhkNofA30FD0QyiMOT6kw8efG
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 864)
+  - api_key: eyIwIjoiSU4iLCIxIjoiSU4tVE4iLCIyIjpmYWxzZSwiMyI6Imdvb2dsZS5jby5pbiIsIjQiOiIiLCI1Ijp0cnVlLCI2IjpmYWxz
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 869)
+  - api_key: BP2RqzWDh8CGtimZ9ulTvOg7OolDEMcstzyReCr4S2kUioJ4kxE4qYOmtwoEcQeWivXFr3Sp2fPiVwDSIJKNukU
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 886)
+  - api_key: dec3fb9e-94ec-41a7-bbf8-8c53bb9cbd1d
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 886)
+  - api_key: BKyCXgGDjipFvsprwTIdaQ7O9ieLD6E3O3
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 886)
+  - api_key: Yti0aVWKCCdyUaxn4aW1BvmfVRhD9rjS1oI4oBICreVrTyjoiW3I
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 886)
+  - api_key: cde8d9c3-9d9a-419f-bf18-64ef139b8978
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 886)
+  - api_key: BIP3ZwV91tk5AmTGLpl3Z2nd9zyT8DEp
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 886)
+  - api_key: cd1255cc-c3f1-49a0-8893-aa8c7dca08c0
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 886)
+  - api_key: ecLGt2Cnx88eF8wB1cDjj829gdNlYZPD17r
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 886)
+  - api_key: aa1c1483-b497-45ae-9eb0-0931adb83584
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 886)
+  - api_key: ApH6eHhLR6aCdASAY5uk87oH9v0F5K8owWiGQRUi6a2t1YQ1nOU1wE5
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 886)
+  - api_key: 5470f5c6-aa96-4e4d-b966-f237e5464c38
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 886)
+  - api_key: NHZg1sxd38RtciRpRUtIRPgQAAACCeyJvcmlnaW4iOiJodHRwczovL3d3dy5nb29nbGV0YWdtYW5hZ2VyLmNvbTo0NDMiLCJmZWF
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 911)
+  - api_key: 0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 3950)
+  - api_key: allow_ad_personalization_signals
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 4464)
+  - api_key: disable_merchant_reported_purchases
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 4524)
+  - api_key: enhanced_conversions_automatic_settings
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 4540)
+  - api_key: is_fl_fallback_conversion_flow_allowed
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 4759)
+  - api_key: is_sgtm_ga_ads_conversion_study_control_group
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 4771)
+  - api_key: local_storage_aw_conversion_counters
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 4780)
+  - api_key: SHARED_USER_ID_SET_AFTER_REQUEST
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 4886)
+  - api_key: INVALID_GA4_LAST_EVENT_TIMESTAMP
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 4889)
+  - api_key: GA4_STALE_SESSION_COOKIE_SELECTED
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 4891)
+  - api_key: GA_ADS_LINK_BEFORE_CONVERSION_MARKING
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 4899)
+  - api_key: ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 7597)
+  - api_key: 0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 11123)
+  - api_key: 0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 11123)
+  - api_key: 0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 11129)
+  - api_key: 0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 11132)
+  - api_key: 0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 11132)
+  - api_key: 0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 11153)
+  - api_key: 0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 11153)
+  - api_key: 0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 11158)
+  - api_key: 0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ-_
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 11169)
+  - api_key: LEGACY_ENHANCED_CONVERSION_JS_VARIABLE
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 11346)
+  - api_key: FLOODLIGHT_COUNTING_METHOD_UNKNOWN
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 11351)
+  - api_key: FLOODLIGHT_COUNTING_METHOD_STANDARD
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 11352)
+  - api_key: FLOODLIGHT_COUNTING_METHOD_UNIQUE
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 11353)
+  - api_key: FLOODLIGHT_COUNTING_METHOD_PER_SESSION
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 11354)
+  - api_key: FLOODLIGHT_COUNTING_METHOD_TRANSACTIONS
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 11355)
+  - api_key: FLOODLIGHT_COUNTING_METHOD_ITEMS_SOLD
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 11356)
+  - api_key: FORM_INTERACTION_PERMISSION_DENIED
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 11358)
+  - api_key: GPP_ERROR_STRING_IS_DEPRECATED_SPEC
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 16882)
+  - api_key: GPP_ERROR_STRING_EXPECTED_APPLICATION_SECTION_ARRAY
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 16890)
+  - api_key: GPP_ERROR_STRING_LISTENER_REGISTRATION_TIMEOUT
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 16927)
+  - api_key: GPP_ERROR_STRING_REMOVE_EVENT_LISTENER_ERROR
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 16937)
+  - api_key: enableAutoEventOnElementVisibility
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 17955)
+  - api_key: enableAutoEventOnFormInteraction
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 17964)
+  - api_key: enableAutoEventOnYouTubeActivity
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 18029)
+  - api_key: unsubscribeFromCrossContainerData
+    File: https://www.googletagmanager.com/gtag/js?id=UA-179535575-1 (Line: 20619)
+  - api_key: 6LdNSWoaAAAAADXG4GbfguTiqGDWIJFecBO-bB0G
+    File: https://iurl.pk/user/login (Line: 3)
+  - api_key: 6LdNSWoaAAAAADXG4GbfguTiqGDWIJFecBO-bB0G
+    File: https://iurl.pk/user/login (Line: 3)
+
+AUTHENTICATION ENDPOINTS:
+  - https://iurl.pk/user/login
+  - https://iurl.pk/user/login/forgot
+  - https://iurl.pk/user/login/facebook
+  - https://iurl.pk/user/login/google
+
+API ENDPOINTS:
+  - GET https://www.google.com/ccm/geo
+
+USER INPUT ENDPOINTS (VULNERABLE TO INJECTION):
+  - FORM: https://iurl.pk/user/login/auth
+    Fields: email, password, rememberme, _token
+  - FORM: https://iurl.pk/user/login/auth
+    Fields: email, password, rememberme, _token
+
+SECURITY ISSUES DETECTED:
+  - [Critical] 80 secrets found in JavaScript files
+
+RECOMMENDATIONS:
+  WARNING: SECRETS FOUND IN JS FILES - Remove immediately!
+      -> Check output/iurl_pk/js_analysis/analyzed_js.json for details
+  - Test authentication endpoints for:
+      -> Brute force attacks
+      -> Weak password policies
+      -> Session management issues
+  - PRIORITIZE INPUT ENDPOINTS for:
+      -> SQL Injection
+      -> Cross-Site Scripting (XSS)
+      -> Command Injection
+      -> Path Traversal
+  - TEST API ENDPOINTS for:
+      -> Broken object level authorization
+      -> Excessive data exposure
+      -> Mass assignment
+  - CHECK SECURITY HEADERS:
+      -> Content-Security-Policy
+      -> X-Frame-Options
+      -> Strict-Transport-Security
+      -> X-Content-Type-Options
+
+============================================================
+OUTPUT FILES LOCATION:
+  - Base Directory: output/iurl_pk/
+  - Endpoints:      output/iurl_pk/endpoints/
+  - JS Analysis:    output/iurl_pk/js_analysis/
+  - Reports:        output/iurl_pk/reports/
+  - Attacks:        output/iurl_pk/attacks/
+============================================================
+RECONNAISSANCE COMPLETE
+============================================================

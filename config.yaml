@@ -1,0 +1,72 @@
+# Reconnaissance Configuration
+recon:
+  max_depth: 5
+  max_pages: 1000
+  timeout_seconds: 30
+  concurrent_requests: 10
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  
+  # FIX: Don't ignore .js files
+  ignore_extensions:
+    - .jpg
+    - .jpeg
+    - .png
+    - .gif
+    - .mp4
+    - .mp3
+    - .pdf
+    - .doc
+    - .docx
+    - .ico
+    - .svg
+    - .css
+    # REMOVED: .js from ignore list!
+    
+  # Priority endpoints to discover
+  priority_endpoints:
+    - /api/
+    - /rest/
+    - /graphql
+    - /admin
+    - /dashboard
+    - /swagger
+    - /docs
+    - /v1/
+    - /v2/
+    - /static/js/
+    - /assets/js/
+    - /js/
+
+# JavaScript Analysis Configuration
+js_analysis:
+  secrets_patterns:
+    api_key:
+      - r'[a-zA-Z0-9]{32,}'  # Generic API key (minimum 32 chars)
+      - r'AIza[0-9A-Za-z-_]{35}'  # Google API
+      - r'sk-[a-zA-Z0-9]{48}'  # OpenAI
+      - r'sk_live_[a-zA-Z0-9]{24}'  # Stripe Secret
+      - r'pk_live_[a-zA-Z0-9]{24}'  # Stripe Publishable
+      - r'AKIA[0-9A-Z]{16}'  # AWS Access Key
+      - r'secret_[a-zA-Z0-9]{32}'  # Generic secret
+      - r'token_[a-zA-Z0-9]{32}'  # Generic token
+    
+    credentials:
+      - r'password\s*[:=]\s*["\']([^"\']+)["\']'
+      - r'username\s*[:=]\s*["\']([^"\']+)["\']'
+      - r'auth\s*[:=]\s*["\']([^"\']+)["\']'
+      - r'authorization\s*[:=]\s*["\']([^"\']+)["\']'
+      - r'Basic\s+[a-zA-Z0-9+/=]{20,}'  # Basic auth with minimum length
+      - r'Bearer\s+[a-zA-Z0-9._-]{20,}'  # Bearer token with minimum length
+    
+    cloud_services:
+      - r'twilio\.(accountSid|authToken)\s*[:=]\s*["\']([^"\']+)["\']'
+      - r'SENDGRID_API_KEY\s*[:=]\s*["\']([^"\']+)["\']'
+      - r'AZURE_[A-Z_]+_KEY\s*[:=]\s*["\']([^"\']+)["\']'
+      - r'AWS_[A-Z_]+_KEY\s*[:=]\s*["\']([^"\']+)["\']'
+      - r'GCP_[A-Z_]+_KEY\s*[:=]\s*["\']([^"\']+)["\']'
+      - r'openai\s*[:=]\s*["\']([^"\']+)["\']'
+      - r'huggingface\s*[:=]\s*["\']([^"\']+)["\']'
+      - r'STRIPE_[A-Z_]+_KEY\s*[:=]\s*["\']([^"\']+)["\']'
+      - r'GITHUB_[A-Z_]+_KEY\s*[:=]\s*["\']([^"\']+)["\']'
+      - r'SLACK_[A-Z_]+_KEY\s*[:=]\s*["\']([^"\']+)["\']'
+      - r'DISCORD_[A-Z_]+_KEY\s*[:=]\s*["\']([^"\']+)["\']'

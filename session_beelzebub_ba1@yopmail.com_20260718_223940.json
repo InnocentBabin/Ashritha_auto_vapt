@@ -1,0 +1,14 @@
+{
+  "session_id": "default_beelzebub_ba1@yopmail.com_1784394580",
+  "username": "beelzebub_ba1@yopmail.com",
+  "cookies": {
+    "PHPSESSID": "tti66qb5ujiq9jk44ctp0rhkvv",
+    "visid_incap_3298446": "ud7reN6DRlKdFzWm+UXqQUizW2oAAAAAQUIPAAAAAAC+HIAq0B4hjPpXKVF0qWGk",
+    "incap_ses_1697_3298446": "vV3JQrIkRkP/WOdTCfWMF0izW2oAAAAAIo81scfc0M0wiAIUP8581w=="
+  },
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (compatible; VAPT-Bot/1.0)"
+  },
+  "expires_at": 1784398180.403089,
+  "login_url": "https://jldemc.in/cms/users/index.php"
+}

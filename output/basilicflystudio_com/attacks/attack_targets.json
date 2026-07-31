@@ -1,0 +1,5139 @@
+{
+  "attack_targets": {
+    "attack_targets": {
+      "sql_injection": [
+        {
+          "url": "https://basilicflystudio.com/wp-content/mu-plugins/wpcomsh/jetpack_vendor/automattic/jetpack-connection/dist/jetpack-sso-login.css?minify=false&ver=8.7.9-alpha",
+          "method": "GET",
+          "params": [
+            "minify",
+            "ver"
+          ]
+        },
+        {
+          "url": "https://i0.wp.com/basilicflystudio.com/wp-content/uploads/2024/12/Final-Logo_17.07.2025_black%404x.png?fit=32%2C29&ssl=1",
+          "method": "GET",
+          "params": [
+            "fit",
+            "ssl"
+          ]
+        },
+        {
+          "url": "https://i0.wp.com/basilicflystudio.com/wp-content/uploads/2024/12/Final-Logo_17.07.2025_black%404x.png?fit=192%2C172&ssl=1",
+          "method": "GET",
+          "params": [
+            "fit",
+            "ssl"
+          ]
+        },
+        {
+          "url": "https://i0.wp.com/basilicflystudio.com/wp-content/uploads/2024/12/Final-Logo_17.07.2025_black%404x.png?fit=180%2C161&ssl=1",
+          "method": "GET",
+          "params": [
+            "fit",
+            "ssl"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php?action=jetpack-sso&redirect_to=https%3A%2F%2Fbasilicflystudio.com%2Fwp-admin%2F",
+          "method": "GET",
+          "params": [
+            "action",
+            "redirect_to"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php?redirect_to=https%3A%2F%2Fbasilicflystudio.com%2Fwp-admin%2F&reauth=1&jetpack-sso-show-default-form=1",
+          "method": "GET",
+          "params": [
+            "redirect_to",
+            "reauth",
+            "jetpack-sso-show-default-form"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php?redirect_to=https%3A%2F%2Fbasilicflystudio.com%2Fwp-admin%2F&reauth=1&jetpack-sso-show-default-form=0",
+          "method": "GET",
+          "params": [
+            "redirect_to",
+            "reauth",
+            "jetpack-sso-show-default-form"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php?action=lostpassword",
+          "method": "GET",
+          "params": [
+            "action"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/themes/astra/assets/css/minified/main.min.css?ver=4.8.7",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/uploads/premium-addons-elementor/pa-frontend-ec6d03819.min.css?ver=1784399851",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/jeg-elementor-kit/assets/css/elements/main.css?ver=2.6.12",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/categories-images/assets/css/zci-styles.css?ver=3.3.1",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/piotnet-addons-for-elementor/assets/css/minify/extension.min.css?ver=2.4.35",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/qi-addons-for-elementor/assets/css/grid.min.css?ver=1.8.9",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/qi-addons-for-elementor/assets/css/helper-parts.min.css?ver=1.8.9",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/qi-addons-for-elementor/assets/css/main.min.css?ver=1.8.9",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=3.27.6",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/uploads/elementor/css/post-6.css?ver=1769597318",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementor/assets/lib/animations/styles/fadeIn.min.css?ver=3.27.6",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementor/assets/css/widget-text-editor.min.css?ver=3.27.6",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementor/assets/lib/animations/styles/fadeInRight.min.css?ver=3.27.6",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/qi-addons-for-elementor/assets/plugins/swiper/8.4.5/swiper.min.css?ver=8.4.5",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=3.27.6",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementor-pro/assets/css/widget-media-carousel.min.css?ver=3.25.0",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementor-pro/assets/css/widget-carousel-module-base.min.css?ver=3.25.0",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-grow.min.css?ver=3.27.6",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementor/assets/lib/animations/styles/fadeInUp.min.css?ver=3.27.6",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=3.27.6",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=3.27.6",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css?ver=4.10.89",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-css/slick.min.css?ver=4.10.89",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/uploads/elementor/css/post-11.css?ver=1784027765",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/metform/public/assets/lib/cute-alert/style.css?ver=4.0.0",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/metform/public/assets/css/text-editor.css?ver=4.0.0",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=3.27.6",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=3.27.6",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=3.27.6",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.27.6",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min.css?ver=3.27.6",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementor/assets/lib/animations/styles/fadeInDown.min.css?ver=3.27.6",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/uploads/elementor/css/post-7853.css?ver=1769597319",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/uploads/elementor/css/post-7169.css?ver=1769597319",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/uploads/elementor/css/post-1348.css?ver=1770805154",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/v4-shims.min.css?ver=3.27.6",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/fwdu3dcar/css/fwdu3dcar.css?ver=3.0",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementskit-lite/widgets/init/assets/css/widget-styles.css?ver=3.4.8",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementskit-lite/widgets/init/assets/css/responsive.css?ver=3.4.8",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementskit-lite/widgets/init/assets/css/odometer-theme-default.css?ver=3.4.8",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/royal-elementor-addons/assets/css/lib/animations/text-animations.min.css?ver=1.7.1017",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/royal-elementor-addons/assets/css/frontend.min.css?ver=1.7.1017",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://fonts-api.wp.com/css?family=DM+Sans:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic%7CCinzel:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic%7CMontserrat:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap&ver=7.0.2",
+          "method": "GET",
+          "params": [
+            "family",
+            "display",
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/jeg-elementor-kit/assets/fonts/jkiticon/jkiticon.css?ver=2.6.12",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementskit-lite/modules/elementskit-icon-pack/assets/css/ekiticons.css?ver=3.4.8",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/xmlrpc.php?rsd",
+          "method": "GET",
+          "params": []
+        },
+        {
+          "url": "https://basilicflystudio.com/?custom-css=418a2f29e6",
+          "method": "GET",
+          "params": [
+            "custom-css"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/jeg-elementor-kit/lib/jeg-framework/assets/css/jeg-dynamic-styles.css?ver=1.3.0",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/uploads/elementor/css/post-463.css?ver=1780592998",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/uploads/elementor/css/post-174.css?ver=1780705143",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/brave-popup-builder/assets/css/frontend.min.css?ver=7.0.2",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/plugins/elementor-pro/assets/css/conditionals/popup.min.css?ver=3.25.0",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        },
+        {
+          "url": "https://fonts-api.wp.com/css?family=Inter+Tight:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap&ver=7.0.2",
+          "method": "GET",
+          "params": [
+            "family",
+            "display",
+            "ver"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/?page_id=5446",
+          "method": "GET",
+          "params": [
+            "page_id"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/?page_id=1240",
+          "method": "GET",
+          "params": [
+            "page_id"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/?page_id=1095",
+          "method": "GET",
+          "params": [
+            "page_id"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/?page_id=195",
+          "method": "GET",
+          "params": [
+            "page_id"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/?page_id=890",
+          "method": "GET",
+          "params": [
+            "page_id"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/?page_id=4556",
+          "method": "GET",
+          "params": [
+            "page_id"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/?page_id=3430",
+          "method": "GET",
+          "params": [
+            "page_id"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/?page_id=8211",
+          "method": "GET",
+          "params": [
+            "page_id"
+          ]
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-content/uploads/premium-addons-elementor/pa-frontend-ec6d03819.min.css?ver=1784400918",
+          "method": "GET",
+          "params": [
+            "ver"
+          ]
+        }
+      ],
+      "xss": [
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        },
+        {
+          "url": "https://basilicflystudio.com/wp-login.php",
+          "method": "POST",
+          "field": "log",
+          "field_type": "text"
+        }
+      ],
+      "command_injection": [],
+      "path_traversal": [],
+      "idor": [
+        {
+          "url": "https://i0.wp.com/basilicflystudio.com/wp-content/uploads/2024/12/Final-Logo_17.07.2025_black%404x.png?fit=32%2C29&ssl=1",
+          "method": "GET"
+        },
+        {
+          "url": "https://i0.wp.com/basilicflystudio.com/wp-content/uploads/2024/12/Final-Logo_17.07.2025_black%404x.png?fit=192%2C172&ssl=1",
+          "method": "GET"
+        },
+        {
+          "url": "https://i0.wp.com/basilicflystudio.com/wp-content/uploads/2024/12/Final-Logo_17.07.2025_black%404x.png?fit=180%2C161&ssl=1",
+          "method": "GET"
+        }
+      ],
+      "file_upload": []
+    },
+    "authenticated_endpoints": [],
+    "public_endpoints": []
+  },
+  "timestamp": "2026-07-19T00:30:47.678238"
+}
